@@ -1,0 +1,3292 @@
+<!-- v 1 of code for W3PN Neocypherpunk Summit 2026 --> 
+<!-- sauce: https://web3privacy.github.io/s26ber/ -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <link rel="icon" href="./favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta http-equiv="content-security-policy" content="script-src 'self' 'unsafe-inline'; form-action 'self';">
+    <link href="./w3pevent.css?v=5" rel="stylesheet">
+    <title>Neocypherpunk Summit | 14 Jun 2026</title>
+    <meta name="description" content="14 Jun 2026 - 2025 was an exceptional year: 10000 people, 130 speakers from Eva Galperin (EFF) to Roger Dingledine (Tor) speaking. We decided to make a sequel and strengthen Cypherpunk activism, culture and actions.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@web3privacy">
+    <meta name="twitter:title" content="Neocypherpunk Summit #1">
+    <meta name="twitter:description" content="14 Jun 2026 - 2025 was an exceptional year: 10000 people, 130 speakers from Eva Galperin (EFF) to Roger Dingledine (Tor) speaking. We decided to make a sequel and strengthen Cypherpunk activism, culture and actions.">
+    <meta name="twitter:image" content="https://s26ber.web3privacy.info/img/embed.png">
+    <meta property="og:url" content="https://s26ber.web3privacy.info">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Neocypherpunk Summit #1">
+    <meta property="og:description" content="14 Jun 2026 - 2025 was an exceptional year: 10000 people, 130 speakers from Eva Galperin (EFF) to Roger Dingledine (Tor) speaking. We decided to make a sequel and strengthen Cypherpunk activism, culture and actions.">
+    <meta property="og:image" content="https://s26ber.web3privacy.info/img/embed.png">
+    <meta property="og:image:width" content="1177">
+    <meta property="og:image:height" content="791">
+  </head>
+  <body>
+    <div class="relative w-full min-h-screen text-white">
+      <div id="header" class="fixed w-full h-18 z-40" style="top: 0px;">
+        <!-- Hidden checkbox for menu toggle -->
+        <input type="checkbox" id="mobile-menu-toggle" class="mobile-menu-checkbox" style="display: none;">
+        
+        <div class="navbar-minimal px-10 py-2">
+          <!-- Desktop Navigation -->
+          <div class="desktop-nav flex justify-between items-center my-1">
+            <!-- Logo -->
+            <div class="flex items-center">
+              <a href="#intro">
+                <img src="./img/web3-privacylogo-horizontal.png" alt="Web3Privacy Now" style="width: 13rem;">
+              </a>
+            </div>
+            <!-- Navigation Links -->
+            <div class="flex items-center gap-8 text-base">
+              <div class="m-1">
+                <a class="nav-link-minimal" href="#speakers">Speakers</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="./agenda.html">Program</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="#tickets">Tickets</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="#partners">Partners</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="#team">Team</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="https://tally.so/r/3lLqKo" target="_blank">Volunteer</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Navigation -->
+          <div class="mobile-nav flex justify-between items-center">
+            <!-- Logo for Mobile -->
+            <div class="mobile-logo">
+              <a href="#intro">
+                <img src="./img/web3-privacylogo-horizontal.png" alt="Web3Privacy Now" style="width: 8.5rem;">
+              </a>
+            </div>
+            <!-- Mobile Navigation Controls -->
+            <div class="mobile-nav-controls">
+              <!-- Hamburger Icon -->
+              <label for="mobile-menu-toggle" class="hamburger-icon" data-hidden="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M3 6H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </label>
+              
+              <!-- Close Icon -->
+              <label for="mobile-menu-toggle" class="close-icon" data-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </label>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div class="mobile-menu-panel" data-hidden="true">
+          <label for="mobile-menu-toggle" class="mobile-menu-close">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </label>
+        <div class="mobile-menu-items">
+          <label for="mobile-menu-toggle" class="mobile-nav-item">
+            <a class="nav-link-minimal" href="#speakers">Speakers</a>
+          </label>
+          <label for="mobile-menu-toggle" class="mobile-nav-item">
+            <a class="nav-link-minimal" href="./agenda.html">Program</a>
+          </label>
+          <label for="mobile-menu-toggle" class="mobile-nav-item">
+            <a class="nav-link-minimal" href="#tickets">Tickets</a>
+          </label>
+          <label for="mobile-menu-toggle" class="mobile-nav-item">
+            <a class="nav-link-minimal" href="#partners">Partners</a>
+          </label>
+          <label for="mobile-menu-toggle" class="mobile-nav-item">
+            <a class="nav-link-minimal" href="#team">Team</a>
+          </label>
+          <label for="mobile-menu-toggle" class="mobile-nav-item">
+            <a class="nav-link-minimal" href="https://tally.so/r/3lLqKo" target="_blank">Volunteer</a>
+          </label>
+        </div>
+      </div>
+      </div>
+
+      <!-- Hero Section -->
+      <div id="intro" class="w-full">
+        <div class="hero-container">
+          <div class="hero-content">
+            <div class="hero-spacer"></div>
+            <img src="./img/logo white.png" alt="Neocypherpunk Summit" class="hero-logo">
+            <div class="hero-main">
+              <h2 class="about-headline">Without privacy there is no democracy.</h2>
+              <p class="hero-tagline">June 14 2026, 10:00 - 18:00<br><a href="https://luma.com/f47k4xnd" target="_blank">Funkhaus Berlin</a></p>
+              <a href="https://luma.com/f47k4xnd" class="feature-btn" target="_blank">Register here →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- About Section (anchor preserved for nav) -->
+      <div id="about" class="w-full"></div>
+
+      <!-- Summit Description -->
+      <section class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="mx-auto max-w-4xl text-center">
+          <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85);">
+            Gathering at Berlin's historic Funkhaus, the <strong>Neocypherpunk Summit</strong> brings together a global network of hacktivists, researchers, technologists, whistleblowers, philosophers, lawyers &amp; policy-makers.
+          </p>
+          <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85); margin-top: 1rem;">
+            From defending resistance networks under political duress to scaling cryptography as civic infrastructure, the summit explores how open protocols and privacy tools become a resilient, shared foundation for digital autonomy, free assembly, and accountability.
+          </p>
+        </div>
+      </section>
+
+      <!-- What To Expect Section -->
+      <section class="feature-carousel px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <h2 id="program" class="testimonials-title text-center">
+            What to Expect
+          </h2>
+        </div>
+
+        <!-- Desktop: 3×2 Grid -->
+        <div class="feature-grid feature-grid-desktop">
+          <div class="feature-card">
+            <div class="feature-image">
+              <img src="./img/dialogue.png" alt="Dialogue" class="feature-img" style="object-position: center 30%;">
+            </div>
+            <h3 class="feature-title">Dialogue</h3>
+            <p class="feature-description">
+              Discourse to identify and bridge gaps in knowledge, alignment, values and vision.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-image">
+              <img src="./img/knowledge-exchange.jpeg" alt="Knowledge Exchange" class="feature-img">
+            </div>
+            <h3 class="feature-title">Knowledge Exchange</h3>
+            <p class="feature-description">
+              Develop skills, strategies and intuition for hacking, organizing and advocacy.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-image">
+              <img src="./img/rituals.jpg" alt="Rituals" class="feature-img">
+            </div>
+            <h3 class="feature-title">Rituals</h3>
+            <p class="feature-description">
+              Activations and participatory programming inviting exploration through creativity and play.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-image">
+              <img src="./img/field-building.jpg" alt="Field Building" class="feature-img">
+            </div>
+            <h3 class="feature-title">Field Building</h3>
+            <p class="feature-description">
+              Nourish a cross-disciplinary community of practice exploring how privacy mediates power.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-image">
+              <img src="./img/showcases1.jpg" alt="Showcases" class="feature-img">
+            </div>
+            <h3 class="feature-title">Showcases</h3>
+            <p class="feature-description">
+              Discover bold ideas, meet the makers, and explore innovations shaping the future.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-image">
+              <img src="./img/debates.png" alt="Debates" class="feature-img">
+            </div>
+            <h3 class="feature-title">Debates</h3>
+            <p class="feature-description">
+              World-class leaders go head-to-head, rethinking the systems and norms that shape our world.
+            </p>
+          </div>
+        </div>
+
+        <!-- Mobile: Collapsible Accordion (matches theme accordion style) -->
+        <div class="feature-accordion">
+          <div class="faq-container mx-auto max-w-4xl">
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleExpect(1)">
+                <h3 class="faq-question">Dialogue</h3>
+                <span class="faq-icon" id="expect-icon-1">+</span>
+              </button>
+              <div class="faq-content" id="expect-content-1">
+                <div class="faq-answer">
+                  <div class="feature-image" style="border-radius: 12px; overflow: hidden; margin-bottom: 1rem;">
+                    <img src="./img/dialogue.png" alt="Dialogue" class="feature-img" style="object-position: center 30%;">
+                  </div>
+                  <p>Discourse to identify and bridge gaps in knowledge, alignment, values and vision.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleExpect(2)">
+                <h3 class="faq-question">Knowledge Exchange</h3>
+                <span class="faq-icon" id="expect-icon-2">+</span>
+              </button>
+              <div class="faq-content" id="expect-content-2">
+                <div class="faq-answer">
+                  <div class="feature-image" style="border-radius: 12px; overflow: hidden; margin-bottom: 1rem;">
+                    <img src="./img/knowledge-exchange.jpeg" alt="Knowledge Exchange" class="feature-img">
+                  </div>
+                  <p>Develop skills, strategies and intuition for hacking, organizing and advocacy.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleExpect(3)">
+                <h3 class="faq-question">Rituals</h3>
+                <span class="faq-icon" id="expect-icon-3">+</span>
+              </button>
+              <div class="faq-content" id="expect-content-3">
+                <div class="faq-answer">
+                  <div class="feature-image" style="border-radius: 12px; overflow: hidden; margin-bottom: 1rem;">
+                    <img src="./img/rituals.jpg" alt="Rituals" class="feature-img">
+                  </div>
+                  <p>Activations and participatory programming inviting exploration through creativity and play.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleExpect(4)">
+                <h3 class="faq-question">Field Building</h3>
+                <span class="faq-icon" id="expect-icon-4">+</span>
+              </button>
+              <div class="faq-content" id="expect-content-4">
+                <div class="faq-answer">
+                  <div class="feature-image" style="border-radius: 12px; overflow: hidden; margin-bottom: 1rem;">
+                    <img src="./img/field-building.jpg" alt="Field Building" class="feature-img">
+                  </div>
+                  <p>Nourish a cross-disciplinary community of practice exploring how privacy mediates power.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleExpect(5)">
+                <h3 class="faq-question">Showcases</h3>
+                <span class="faq-icon" id="expect-icon-5">+</span>
+              </button>
+              <div class="faq-content" id="expect-content-5">
+                <div class="faq-answer">
+                  <div class="feature-image" style="border-radius: 12px; overflow: hidden; margin-bottom: 1rem;">
+                    <img src="./img/showcases1.jpg" alt="Showcases" class="feature-img">
+                  </div>
+                  <p>Discover bold ideas, meet the makers, and explore innovations shaping the future.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleExpect(6)">
+                <h3 class="faq-question">Debates</h3>
+                <span class="faq-icon" id="expect-icon-6">+</span>
+              </button>
+              <div class="faq-content" id="expect-content-6">
+                <div class="faq-answer">
+                  <div class="feature-image" style="border-radius: 12px; overflow: hidden; margin-bottom: 1rem;">
+                    <img src="./img/debates.png" alt="Debates" class="feature-img">
+                  </div>
+                  <p>World-class leaders go head-to-head, rethinking the systems and norms that shape our world.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conference Themes Section -->
+      <section class="px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <h2 class="testimonials-title text-center">Neocypherpunk Themes</h2>
+        </div>
+
+        <!-- Desktop: Flip Card Grid -->
+        <div class="theme-grid-desktop">
+          <div class="theme-grid">
+            <div class="theme-flip-card">
+              <div class="theme-flip-inner">
+                <div class="theme-flip-front">
+                  <h3 class="theme-flip-title">Cryptography as Civic Infrastructure</h3>
+                  <p class="theme-flip-question">How do privacy tools become essential infrastructure for democratic participation serving technologists, journalists, organizers, and citizens?</p>
+                </div>
+                <div class="theme-flip-back">
+                  <p>Encryption, anonymous communication, and verifiable credentials are no longer niche concerns. Digital systems have become ubiquitous surveillance machines and cryptography is our defense. Applied cryptography functions as civic infrastructure: enabling whistleblowing, protecting protest movements, securing elections, and preserving press freedom.</p>
+                </div>
+              </div>
+            </div>
+            <div class="theme-flip-card">
+              <div class="theme-flip-inner">
+                <div class="theme-flip-front">
+                  <h3 class="theme-flip-title">Resistance Networks</h3>
+                  <p class="theme-flip-question">How can privacy infrastructure be maintained under political duress to ensure the resilience and censorship-resistance of social movements?</p>
+                </div>
+                <div class="theme-flip-back">
+                  <p>This theme centers practical, field-tested approaches to censorship circumvention, mesh networks, and secure coordination in hostile environments. It foregrounds the people deploying these tools in the hardest conditions, asking what builders need to hear from them about case studies, operational security, and the gap between what exists and what's needed.</p>
+                </div>
+              </div>
+            </div>
+            <div class="theme-flip-card">
+              <div class="theme-flip-inner">
+                <div class="theme-flip-front">
+                  <h3 class="theme-flip-title">Open Protocols &amp; Digital Autonomy</h3>
+                  <p class="theme-flip-question">How do open protocols and p2p systems reshape power dynamics on the internet?</p>
+                </div>
+                <div class="theme-flip-back">
+                  <p>The open social web, federated infrastructure, and peer-to-peer architectures offer alternatives to extractive platforms and surveillance wrapped as advertising. This theme explores stack independence, protocol governance, interoperability, and practical shifts from centralized services to digital autonomy.</p>
+                </div>
+              </div>
+            </div>
+            <div class="theme-flip-card">
+              <div class="theme-flip-inner">
+                <div class="theme-flip-front">
+                  <h3 class="theme-flip-title">Digital Rights &amp; Legal Defense</h3>
+                  <p class="theme-flip-question">How do current legal and regulatory frameworks impact the right to privacy, and what strategies are being used to navigate these changes?</p>
+                </div>
+                <div class="theme-flip-back">
+                  <p>As state security mandates increasingly clash with civil liberties, a coordinated defense is no longer optional. This theme maps the shifting regulatory landscape from EU Chat Control to global digital identity schemes. We explore the legal strategies human rights lawyers, researchers, and technologists are using to safeguard the right to privacy.</p>
+                </div>
+              </div>
+            </div>
+            <div class="theme-flip-card">
+              <div class="theme-flip-inner">
+                <div class="theme-flip-front">
+                  <h3 class="theme-flip-title">Privacy for the Commons</h3>
+                  <p class="theme-flip-question">What strategies can we use to embed privacy as a collective habit instead of an individual burden?</p>
+                </div>
+                <div class="theme-flip-back">
+                  <p>Privacy is often framed as personal protection. This theme reframes it as a public good, examining community threat modeling, collective data stewardship, mutual aid security practices, and the cultural work of normalizing encryption. The central question is how those that need it the most can adopt privacy infrastructure at critical mass.</p>
+                </div>
+              </div>
+            </div>
+            <div class="theme-flip-card">
+              <div class="theme-flip-inner">
+                <div class="theme-flip-front">
+                  <h3 class="theme-flip-title">AI, Power &amp; the Surveillance Economy</h3>
+                  <p class="theme-flip-question">What is the relationship between AI development and mass surveillance, and what does a privacy-respecting alternative look like?</p>
+                </div>
+                <div class="theme-flip-back">
+                  <p>The AI industry was built on the infrastructure of the surveillance economy: the same data collection pipelines that have tracked users' behavior at scale trained the models reshaping public life today. This theme examines how AI systems extend surveillance with new surface areas for attacks, how power is concentrating, and what it takes to build AIs that respect the digital commons.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile: Accordion -->
+        <div class="theme-accordion">
+          <div class="faq-container mx-auto max-w-4xl">
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleTheme(1)">
+                <h3 class="faq-question">Cryptography as Civic Infrastructure</h3>
+                <span class="faq-icon" id="theme-icon-1">+</span>
+              </button>
+              <div class="faq-content" id="theme-content-1">
+                <div class="faq-answer">
+                  <p><em>How do privacy tools become essential infrastructure for democratic participation serving technologists, journalists, organizers, and citizens?</em></p>
+                  <p>Encryption, anonymous communication, and verifiable credentials are no longer niche concerns. Digital systems have become ubiquitous surveillance machines and cryptography is our defense. Applied cryptography functions as civic infrastructure: enabling whistleblowing, protecting protest movements, securing elections, and preserving press freedom.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleTheme(2)">
+                <h3 class="faq-question">Resistance Networks</h3>
+                <span class="faq-icon" id="theme-icon-2">+</span>
+              </button>
+              <div class="faq-content" id="theme-content-2">
+                <div class="faq-answer">
+                  <p><em>How can privacy infrastructure be maintained under political duress to ensure the resilience and censorship-resistance of social movements?</em></p>
+                  <p>This theme centers practical, field-tested approaches to censorship circumvention, mesh networks, and secure coordination in hostile environments. It foregrounds the people deploying these tools in the hardest conditions, asking what builders need to hear from them about case studies, operational security, and the gap between what exists and what's needed.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleTheme(3)">
+                <h3 class="faq-question">Open Protocols &amp; Digital Autonomy</h3>
+                <span class="faq-icon" id="theme-icon-3">+</span>
+              </button>
+              <div class="faq-content" id="theme-content-3">
+                <div class="faq-answer">
+                  <p><em>How do open protocols and p2p systems reshape power dynamics on the internet?</em></p>
+                  <p>The open social web, federated infrastructure, and peer-to-peer architectures offer alternatives to extractive platforms and surveillance wrapped as advertising. This theme explores stack independence, protocol governance, interoperability, and practical shifts from centralized services to digital autonomy.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleTheme(4)">
+                <h3 class="faq-question">Digital Rights &amp; Legal Defense</h3>
+                <span class="faq-icon" id="theme-icon-4">+</span>
+              </button>
+              <div class="faq-content" id="theme-content-4">
+                <div class="faq-answer">
+                  <p><em>How do current legal and regulatory frameworks impact the right to privacy, and what strategies are being used to navigate these changes?</em></p>
+                  <p>As state security mandates increasingly clash with civil liberties, a coordinated defense is no longer optional. This theme maps the shifting regulatory landscape from EU Chat Control to global digital identity schemes. We explore the legal strategies human rights lawyers, researchers, and technologists are using to safeguard the right to privacy.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleTheme(5)">
+                <h3 class="faq-question">Privacy for the Commons</h3>
+                <span class="faq-icon" id="theme-icon-5">+</span>
+              </button>
+              <div class="faq-content" id="theme-content-5">
+                <div class="faq-answer">
+                  <p><em>What strategies can we use to embed privacy as a collective habit instead of an individual burden?</em></p>
+                  <p>Privacy is often framed as personal protection. This theme reframes it as a public good, examining community threat modeling, collective data stewardship, mutual aid security practices, and the cultural work of normalizing encryption. The central question is how those that need it the most can adopt privacy infrastructure at critical mass.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" onclick="toggleTheme(6)">
+                <h3 class="faq-question">AI, Power &amp; the Surveillance Economy</h3>
+                <span class="faq-icon" id="theme-icon-6">+</span>
+              </button>
+              <div class="faq-content" id="theme-content-6">
+                <div class="faq-answer">
+                  <p><em>What is the relationship between AI development and mass surveillance, and what does a privacy-respecting alternative look like?</em></p>
+                  <p>The AI industry was built on the infrastructure of the surveillance economy: the same data collection pipelines that have tracked users' behavior at scale trained the models reshaping public life today. This theme examines how AI systems extend surveillance with new surface areas for attacks, how power is concentrating, and what it takes to build AIs that respect the digital commons.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div id="speakers-2025" class="text-white px-4" style="display: none;">
+        <div class="text-center" style="margin-top: 100px; margin-bottom: 30px;">
+          <h2 class="testimonials-title text-center">
+            2025 Speakers
+          </h2>
+        </div>
+        <div class="mt-12">
+          <div class="grid gap-4 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/aya.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">AYA MIYAGUCHI</div>
+                <div class="text-mild">
+                  <a href="https://x.com/ayamiyagotchi" class="hover:underline" target="_blank">@ayamiyagotchi</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p><a href="https://ethereum.foundation/">Ethereum Foundation's President</a></p>
+                </div>
+              </div>
+            </div> 
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/richard-stallman.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4 relative">
+                <div class="mt-4 speaker-name">DR. RICHARD STALLMAN</div>
+                <div class="text-mild">
+                  <a href="https://en.wikipedia.org/wiki/Richard_Stallman" class="hover:underline" target="_blank">@fsf</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Founder <a href="https://en.wikipedia.org/wiki/Richard_Stallman">Free Software Foundation</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/silkenoa.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4 relative">
+                <div class="mt-4 speaker-name">SILKE NOA</div>
+                <div class="text-mild">
+                  <a href="https://x.com/silkenoa" class="hover:underline" target="_blank">@silkenoa</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Lawyer <a href="https://x.com/silkenoa">Stanford, AssangeDAO</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/kurtopsahl.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">KURT OPSAHL</div>
+                <div class="text-mild">
+                  <a href="https://x.com/kurtopsahl" class="hover:underline" target="_blank">@kurtopsahl</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p><a href="https://www.fil.org">Filecoin Foundation</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/vitalik.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">VITALIK BUTERIN</div>
+                <div class="text-mild">
+                  <a href="https://x.com/VitalikButerin" class="hover:underline" target="_blank">@VitalikButerin</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Founder <a href="https://ethereum.foundation/">Ethereum</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/avila.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">RENATA AVILA</div>
+                <div class="text-mild">
+                  <a href="https://x.com/avilarenata" class="hover:underline" target="_blank">@avilarenata</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Founder <a href="https://okfn.org">Open Knowledge Foundation</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/galperin.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">EVA GALPERIN</div>
+                <div class="text-mild">
+                  <a href="https://x.com/evacide" class="hover:underline" target="_blank">@evacide</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Director Of Cybersecurity <a href="https://www.eff.org">Electric Frontier Foundation</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/baylina.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">JORDI BAYLINA</div>
+                <div class="text-mild">
+                  <a href="https://x.com/jbaylina" class="hover:underline" target="_blank">@jbaylina</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Co-founder <a href="https://polygon.technology">Polygon</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/Jennifer_Helsby.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">DR. JENNIFER HELSBY</div>
+                <div class="text-mild">
+                  <a href="https://x.com/redshiftzero" class="hover:underline" target="_blank">@redshiftzero</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>CTO <a href="https://freedom.press/">Freedom of the Press</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/obrien.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">DANNY O'BRIEN</div>
+                <div class="text-mild">
+                  <a href="https://twitter.com/mala" class="hover:underline" target="_blank">@mala</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Senior Fellow<a href="https://fil.org">Filecoin Foundation, EFF</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/naomi.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">NAOMI BROCKWELL</div>
+                <div class="text-mild">
+                  <a href="https://x.com/naomibrockwell" class="hover:underline" target="_blank">@naomibrockwell</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Founder <a href="https://ludlowinstitute.org">NBTV & LudLow Institute</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/dingledine.webp" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ROGER DINGLEDINE</div>
+                <div class="text-mild">
+                  <a href="https://x.com/RogerDingledine" class="hover:underline" target="_blank">@RogerDingledine</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Co-founder <a href="http://torproject.org">Tor</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/amir.jpg" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">AMIR TAAKI</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/Narodism" class="hover:underline" target="_blank">@Narodism</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Core <a href="https://x.com/DarkFiSquad">DarkFi</a></p>
+                  </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div>
+              <img src="./img/speakers-2025/celi.jpg" alt="speaker" class="aspect-square object-cover w-full">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">SOFIA CELI</div>
+              <div class="text-mild">
+                <a href="https://x.com/claucece" class="hover:underline" target="_blank">@claucece</a>
+              </div>
+              <div class="mt-2 text-sm markdown-basic">
+                <p>Cryptography and Security Researcher @ <a href="http://brave.com" class="hover:underline" target="_blank">Brave</a></p>
+              </div>
+            </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/sebastian.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SC BUERGEL.ETH</div>
+                <div class="text-mild">
+                  <a href="https://twitter.com/SCBuergel" class="hover:underline" target="_blank">@SCBuergel</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Co-founder <a href="https://hoprnet.org/" class="hover:underline" target="_blank">HOPR</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/ameen.png" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">AMEEN SOLEIMANI</div>
+                  <div class="text-mild">
+                    <a href="https://twitter.com/ameensol" class="hover:underline" target="_blank">@ameensol</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p><a href="https://twitter.com/0xbowio">Oxbow</a>, <a href="https://twitter.com/MolochDAO">MolochDAO</a></p>
+                  </div>
+                </div>
+            </div>  
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                  <img src="./img/speakers-2025/alan.png" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">ALAN SCOTT</div>
+                  <div class="text-mild">
+                    <a href="https://twitter.com/tsu_kareta" class="hover:underline" target="_blank">@tsu_kareta</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Core Contributor <a href="https://twitter.com/RAILGUN_Project">Railgun</a></p>
+                  </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                  <img src="./img/speakers-2025/fatemeh.png" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">FATEMEH FANNIZADEH</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/Fatalmeh" class="hover:underline" target="_blank">@Fatalmeh</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Legal <a href="https://anoma.foundation/">Anoma Foundation</a></p>
+                  </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                  <img src="./img/speakers-2025/hudson.jpg" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">HUDSON JAMESON</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/hudsonjameson" class="hover:underline" target="_blank">@hudsonjameson</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>VP <a href="https://polygon.technology">Polygon Labs</a></p>
+                  </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/andreas.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ANDREAS TSAMADOS</div>
+                <div class="text-mild">
+                  <a href="https://twitter.com/miroyato" class="hover:underline" target="_blank">@miroyato</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Co-founder <a href="https://twitter.com/fileverse">Fileverse</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/lasha.png" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">LASHA ANTATZE</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/LashaAntadze" class="hover:underline" target="_blank">@LashaAntadze</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Core <a href="https://x.com/rarimo_protocol">Rarimo Protocol</a></p>
+                  </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/auryn.png" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">AURYN MCMILLAN</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/auryn_macmillan" class="hover:underline" target="_blank">@auryn_macmillan</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Core <a href="https://x.com/gnosisguild">Gnosis Guild</a></p>
+                  </div>
+                </div>
+            </div>
+              <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/kilbourn.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">QUINTUS KILBOURN</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/0xQuintus" class="hover:underline" target="_blank">@0xQuintus</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Core <a href="https://www.flashbots.net">Flashbots</a></p>
+                  </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/guyzys.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">GUY ZYSKIND</div>
+                <div class="text-mild">
+                  <a href="https://x.com/GuyZys" class="hover:underline" target="_blank">@GuyZys</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>2x founder, PhD, and cryptographer</p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/oskarth.png" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">OSKARTH</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/oskarth" class="hover:underline" target="_blank">@oskarth</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Lead <a href="https://x.com/iptf_updates">IPTF</a></p>
+                    </div>
+                </div>
+            </div> 
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/peter.jpg" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">PETER VAN VALKENBURGH</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/valkenburgh" class="hover:underline" target="_blank">@valkenburgh</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Director of Research <a href="https://x.com/CoinCenter">Coin Center</a></p>
+                  </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/scott.png" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">SCOTT MOORE</div>
+                  <div class="text-mild">
+                    <a href="https://twitter.com/notscottmoore" class="hover:underline" target="_blank">@notscottmoore</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Co-founder <a href="https://www.gitcoin.co">Gitcoin</a></p>
+                  </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/zac-williamson.jpg" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">ZAC WILLIAMSON</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/Zac_Aztec" class="hover:underline" target="_blank">@Zac_Aztec</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>CEO @ <a href="https://x.com/aztecnetwork">Aztec</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/santiago-siri.jpg" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">SANTIAGO SIRI</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/santisiri" class="hover:underline" target="_blank">@santisiri</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Founder @ <a href="https://x.com/ORG">Democracy Earth</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/paul-dylan-ennis.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">PAUL-DYLAN ENNIS</div>
+                <div class="text-mild">
+                  <a href="https://x.com/post_polar_" class="hover:underline" target="_blank">@post_polar_</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Author @ Absolute Essentials of </a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/josh-swihart.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">JOSH SWIHART</div>
+                <div class="text-mild">
+                  <a href="https://x.com/jswihart" class="hover:underline" target="_blank">@jswihart</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>CEO @ <a href="https://x.com/ElectricCoinCo">Electric Coin & Co</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/andrew-miller.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ANDREW MILLER</div>
+                <div class="text-mild">
+                  <a href="https://x.com/socrates1024" class="hover:underline" target="_blank">@socrates1024</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Core @ <a href="https://teleport.best/">Teleport.Best</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/porter-adams.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">PORTER ADAMS</div>
+                <div class="text-mild">
+                  <a href="https://x.com/portport255" class="hover:underline" target="_blank">@portport255</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Core @ <a href="https://x.com/the_matter_labs">Matter Labs / ZKSync</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/palladino.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SANTIAGO PALLADINO</div>
+                <div class="text-mild">
+                  <a href="https://x.com/smpalladino" class="hover:underline" target="_blank">@smpalladino</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Principal Engineer @ <a href="http://aztec.network">Aztec</a></p>
+                </div>
+              </div>
+            </div>
+          <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/pinyana.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">JORDI PINYANA</div>
+                <div class="text-mild">
+                  <a href="https://x.com/jordipainan" class="hover:underline" target="_blank">@jordipainan</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Co-founder @ <a href="https://vocdoni.io">Vocdoni</a></p>
+                </div>
+              </div>
+            </div>
+          <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/prensyl.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MELANIE PREMSYL</div>
+                <div class="text-mild">
+                  <a href="https://x.com/web3privacy" class="hover:underline" target="_blank">@web3privacy</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p> independent @ <a href="https://web3privacy.info">independent</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/daira-emma-hopwood.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">DAIRA HOPWOOD</div>
+                <div class="text-mild">
+                  <a href="https://x.com/feministPLT" class="hover:underline" target="_blank">@feministPLT</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Research @ <a href="https://x.com/ElectricCoinCo">Zcash</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+                <div>
+                  <img src="./img/speakers-2025/wei-dai.jpg" alt="speaker" class="aspect-square object-cover w-full">
+                </div>
+                <div class="pb-4 px-4">
+                  <div class="mt-4 speaker-name">WEI DAI</div>
+                  <div class="text-mild">
+                    <a href="https://x.com/_weidai" class="hover:underline" target="_blank">@_weidai</a>
+                  </div>
+                  <div class="mt-2 text-sm markdown-basic">
+                    <p>Research Partner @ <a href="https://x.com/1kxnetwork"> 1kx </a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/shady-el-damaty.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SHADY EL DAMATY</div>
+                <div class="text-mild">
+                  <a href="https://x.com/hebbianloop" class="hover:underline" target="_blank">@hebbianloop</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>CEO @ <a href="https://x.com/0xholonym">Holonym</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/dawid-wong.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">DAVID WONG</div>
+                <div class="text-mild">
+                  <a href="https://x.com/cryptodavidw" class="hover:underline" target="_blank">@cryptodavidw</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Core @ <a href="https://x.com/zksecurityXYZ">zkSecurity</a></p>
+                </div>
+              </div>
+            </div>
+              <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/arnaud.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ARNAUD SCHENK</div>
+                <div class="text-mild">
+                  <a href="https://x.com/_ArnaudS_" class="hover:underline" target="_blank">@_ArnaudS_</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Core @ <a href="https://x.com/aztecFND">Aztec Foundation</a></p>
+                </div>
+              </div>
+            </div>
+             <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/andreoli.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">FRANCESCO ANDREOLI</div>
+                <div class="text-mild">
+                  <a href="https://x.com/francescoswiss" class="hover:underline" target="_blank">@francescoswiss</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Core @ <a href="https://x.com/consensys">Consensys & Metamask</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/seth.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SETH FOR PRIVACY</div>
+                <div class="text-mild">
+                  <a href="https://x.com/sethforprivacy" class="hover:underline" target="_blank">@sethforprivacy</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Vice President @ <a href="https://x.com/cakewallet">Cake Wallet</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/alsindi.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">WASSIM ALSINDI</div>
+                <div class="text-mild">
+                  <a href="https://x.com/WassimAlsindi" class="hover:underline" target="_blank">@WassimAlsindi</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Founder @ <a href="https://x.com/0x_salon">0xSalon</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/luke.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">LUKE MULKS</div>
+                <div class="text-mild">
+                  <a href="https://x.com/lukemulks" class="hover:underline" target="_blank">@lukemulks</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>VP BizOps @ <a href="https://x.com/Brave">Brave</a></p>
+                  </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/suji-yan.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SUJI YAN</div>
+                <div class="text-mild">
+                  <a href="https://x.com/suji_yan" class="hover:underline" target="_blank">@suji_yan</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Co-founder @ <a href="https://x.com/realmasknetwork">Mask</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/cperezz.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">CPEREZZ.ETH</div>
+                <div class="text-mild">
+                  <a href="https://x.com/CPerezz19" class="hover:underline" target="_blank">@CPerezz19</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Cryptography @ <a href="https://x.com/Privacy">PSE</a></p>
+                  </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/willscott.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">WILL SCOTT</div>
+                <div class="text-mild">
+                  <a href="https://x.com/willscott" class="hover:underline" target="_blank">@willscott</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Adoption @ <a href="https://x.com/FilFoundation">Filecoin Foundation</a></p>
+                  </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/consigny.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">NICOLAS CONSIGNY</div>
+                <div class="text-mild">
+                  <a href="https://x.com/ncsgy" class="hover:underline" target="_blank">@ncsgy</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Coordination @ <a href="https://ethereum.foundation">Ethereum Foundation</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/winprivacy.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">WOMXN IN W3PN</div>
+                <div class="text-mild">
+                  <a href="https://x.com/winprivacy" class="hover:underline" target="_blank">@winprivacy</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Diversifying the Privacy Ecosystem</p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/joan.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">JOAN ARÚS</div>
+                <div class="text-mild">
+                  <a href="https://x.com/Joan_Arus" class="hover:underline" target="_blank">@Joan_Arus</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>President & Spokesperson @ <a href="https://www.sentinelalliance.org/">Sentinel Alliance</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/daniel.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">DANIEL VASQUEZ</div>
+                <div class="text-mild">
+                  <!-- <a href="https://x.com/daniel" class="hover:underline" target="_blank">@daniel</a> -->
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Head of Growth LATAM <a href="https://nym.com/">Nym</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/polymutex.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">POLYMUTEX</div>
+                <div class="text-mild">
+                  <a href="https://x.com/polymutex" class="hover:underline" target="_blank">@polymutex</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Working on <a href="https://beta.walletbeat.eth.limo/">Walletbeat</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/vlad-1.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">VLAD COSTEA</div>
+                <div class="text-mild">
+                  <a href="https://x.com/TheVladCostea" class="hover:underline" target="_blank">@TheVladCostea</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Host at <a href="https://bitcoin-takeover.com/audio/">Bitcoin Takeover Podcast</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/michael.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MICHAEL</div>
+                <div class="text-mild">
+                  <a href="https://x.com/no89thkey" class="hover:underline" target="_blank">@no89thkey</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Co-founder of <a href="https://x.com/brevis_zk">Brevis</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/cyp.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">CYP</div>
+                <div class="text-mild">
+                  <a href="https://x.com/0xcyp" class="hover:underline" target="_blank">@0xcyp</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Core <a href="https://status.app">Status</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/tobias.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">TOBIAS VOGEL</div>
+                <div class="text-mild">
+                  <a href="https://x.com/T_Birb" class="hover:underline" target="_blank">@T_Birb</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p><a href="https://x.com/consensysaudits">Consensys Diligence</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/sandi.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SANDI FATIC</div>
+                <div class="text-mild">
+                  <a href="https://x.com/chefsale" class="hover:underline" target="_blank">@chefsale</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>CEO <a href="https://l2beat.com/">Calimero Network</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2025/hoobi.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">HOOBI.ETH</div>
+                <div class="text-mild">
+                  <a href="https://x.com/hubkotl" class="hover:underline" target="_blank">@hubkotl</a>
+                </div>
+                <div class="mt-2 text-sm markdown-basic">
+                  <p>Working at <a href="https://l2beat.com/">L2Beat</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="speakers" class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <h2 class="testimonials-title text-center">Speakers</h2>
+        </div>
+        <div>
+          <div class="grid gap-4 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+            <!-- Keynotes -->
+            <a href="https://x.com/@RamyRaoof" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/ramy-raoof-halim.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">RAMY RAOOF HALIM</div>
+                <div class="mt-1 text-sm text-mild">ex-Tor, Amnesty International, Open Technology Fund</div>
+                <div class="mt-1 text-sm text-mild">Privacy researcher defending activists and journalists against surveillance and digital attacks.</div>
+              </div>
+            </a>
+            <a href="https://x.com/Isa" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026//fernandes.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ISABELA FERNANDES</div>
+                <div class="mt-1 text-sm text-mild">Tor</div>
+                <div class="mt-1 text-sm text-mild">Executive director, growing one of the world’s most important anonymity networks.</div>
+              </div>
+            </a>
+            <a href="https://tacticaltech.org/team-and-board/marek-tuszynski/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/marek-tuszynski,.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MAREK TUSZYNSKI</div>
+                <div class="mt-1 text-sm text-mild">Tactical Tech</div>
+                <div class="mt-1 text-sm text-mild">Executive Director and co-founder of Tactical Tech</div>
+              </div>
+            </a>
+            <a href="https://networkcultures.org/geert/biography/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/geert-lovink.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">GEERT LOVINK</div>
+                <div class="mt-1 text-sm text-mild">Institute of Network Cultures</div>
+                <div class="mt-1 text-sm text-mild">Media theorist, professor at the Amsterdam University of Applied Sciences, his latest book - Platform Brutality (2025)</div>
+              </div>
+            </a>
+            
+            <a href="https://x.com/xdamman" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/xavier-dammen.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">XAVIER DAMMAN</div>
+                <div class="mt-1 text-sm text-mild">Open Collective</div>
+                <div class="mt-1 text-sm text-mild">Co-founder of Open Collective bringing transparent funding to digital communities and public goods.</div>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/tatianabazzichelli/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026//tatiana-bazzichelli.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">TATIANA BAZZICHELLI</div>
+                <div class="mt-1 text-sm text-mild">Disruption Network Lab</div>
+                <div class="mt-1 text-sm text-mild">A curator and researcher on information technology, network culture, hacktivism and whistleblowing</div>
+              </div>
+            </a>
+            <a href="https://fsfe.org/about/people/kirschner/kirschner.en.html" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/matthias-kirschner.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MATTHIAS KIRSCHNER</div>
+                <div class="mt-1 text-sm text-mild">President of Free Software Foundation Europe</div>
+                <div class="mt-1 text-sm text-mild">helps organisations, companies and governments to understand how they can benefit from Free Software</div>
+              </div>
+            </a>       
+            <a href="https://x.com/@jayapapaya" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/jaya-klara-brekke.webp" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">JAYA KLARA BREKKE</div>
+                <div class="mt-1 text-sm text-mild">Nym</div>
+                <div class="mt-1 text-sm text-mild">Cryptographic geographer exploring privacy tech through politics, culture, and strategy.</div>
+              </div>
+         
+            </a>
+            <a href
+            <a href="https://x.com/MarinaMarkezic" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/marina-markezic.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MARINA MARKEZIC</div>
+                <div class="mt-1 text-sm text-mild">EUCI</div>
+                <div class="mt-1 text-sm text-mild">EU crypto policy advocate translating regulation into practical strategy for the industry.</div>
+              </div>
+            </a>
+            <!-- Other speakers -->
+            <a href="https://x.com/heckerhut" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/florian-glatz.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">FLORIAN GLATZ</div>
+                <div class="mt-1 text-sm text-mild">Freedom Browser, EUCI</div>
+                <div class="mt-1 text-sm text-mild">Blockchain lawyer shaping European crypto regulation and decentralized public infrastructure.</div>
+              </div>
+            </a>
+            <a href="https://x.com/Suitpossum" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/brett-scott.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">BRETT SCOTT</div>
+                <div class="mt-1 text-sm text-mild">Author</div>
+                <div class="mt-1 text-sm text-mild">Monetary anthropologist unpacking the politics of cash, cards, and digital money.</div>
+              </div>
+            </a>
+            <a href="https://x.com/post_polar_" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/paul-dylan-ennis.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">PAUL DYLAN-ENNIS</div>
+                <div class="mt-1 text-sm text-mild">University College Dublin</div>
+                <div class="mt-1 text-sm text-mild">UCD scholar reading crypto as culture as much as code.</div>
+              </div>
+            </a>
+            <a href="https://x.com/Julio_Linares_" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/julio-linares.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">JULIO LINARES</div>
+                <div class="mt-1 text-sm text-mild">Author, Poetic Technologies</div>
+                <div class="mt-1 text-sm text-mild">Economic anthropologist linking money, basic income, and poetic technologies.</div>
+              </div>
+            </a>
+            <a href="https://x.com/mpg_dd" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/tara-merk.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">TARA MERK</div>
+                <div class="mt-1 text-sm text-mild">PhD BlockchainGov, Metagov</div>
+                <div class="mt-1 text-sm text-mild">Governance researcher studying DAOs, open-source communities, and exit-to-community models.</div>
+              </div>
+            </a>
+             <a href="https://www.colbyt.com" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/cameron-colby-thomson.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">Cameron Colby Thomson</div>
+                <div class="mt-1 text-sm text-mild">Human Rights Foundation</div>
+                <div class="mt-1 text-sm text-mild">Expert in geopolitics and conflict, with a special focus on AI, propaganda, and cyber security tools</div>
+              </div>
+            </a>
+            <a href="https://x.com/rakymnft" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/migle.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MIGLE RAKITAITE</div>
+                <div class="mt-1 text-sm text-mild">Swarm Foundation, WinPrivacy</div>
+                <div class="mt-1 text-sm text-mild">Ecosystem organizer connecting decentralized infrastructure with feminist privacy advocacy.</div>
+              </div>
+            </a>
+            <a href="https://x.com/sbetamc" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/shayan-eskandari.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SHAYAN ESKANDARI</div>
+                <div class="mt-1 text-sm text-mild">MOAV: Mother Of All VPNs</div>
+                <div class="mt-1 text-sm text-mild">Works on Multi-protocol Internet censorship circumvention stack optimized for hostile network environments</div>
+              </div>
+            </a>
+            <a href="https://x.com/willscott" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/will-scott.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">WILL SCOTT</div>
+                <div class="mt-1 text-sm text-mild">Protocol Labs, Snowstorm</div>
+                <div class="mt-1 text-sm text-mild">Network researcher helping decentralized internet infrastructure work in the real world.</div>
+              </div>
+            </a>
+            <a href="https://x.com/andrea_leiter" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/andrea-leiter.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ANDREA LEITER</div>
+                <div class="mt-1 text-sm text-mild">Amsterdam Center for International Law</div>
+                <div class="mt-1 text-sm text-mild">International law scholar studying digital governance, inequality, and private power.</div>
+              </div>
+            </a>
+            <a href="https://x.com/helveticade" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/cade-diehm1.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">CADE DIEHM</div>
+                <div class="mt-1 text-sm text-mild">New Design Congress</div>
+                <div class="mt-1 text-sm text-mild">Researcher mapping how digital infrastructure reshapes power, identity, and society.</div>
+              </div>
+            </a>
+            <a href="https://x.com/1yunglong" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/alessandro-longo.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ALESSANDRO LONGO</div>
+                <div class="mt-1 text-sm text-mild">Reincantamento</div>
+                <div class="mt-1 text-sm text-mild">Reincantamento founder exploring technology through ritual, research, and radical imagination.</div>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/svogelsang/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/sebastian-vogelsang.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SEBASTIAN VOGELSANG</div>
+                <div class="mt-1 text-sm text-mild">Eurosky</div>
+                <div class="mt-1 text-sm text-mild">Aadvances digital sovereignty and public-interest infrastructure for ATProto</div>
+              </div>
+            </a>
+            <a href="https://robutti.me/index.html" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/simone-robutti.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SIMONE ROBUTTI</div>
+                <div class="mt-1 text-sm text-mild">Tech Workers Coalition, Cables Of Resistance</div>
+                <div class="mt-1 text-sm text-mild">Tech Unionism, Algorithmic Accountability, Common Cybernetics</div>
+              </div>
+            </a>
+            <a href="https://x.com/TMIYChao" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/mario-havel.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MARIO HAVEL</div>
+                <div class="mt-1 text-sm text-mild">Ethereum Foundation</div>
+                <div class="mt-1 text-sm text-mild">Ethereum Foundation researcher focused on protocol thinking and coordination.</div>
+              </div>
+            </a>
+             <a href="https://x.com/LefterisJP" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/lefteris-karapetsas.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">LEFTERIS KARAPETSAS</div>
+                <div class="mt-1 text-sm text-mild">rotki</div>
+                <div class="mt-1 text-sm text-mild">Long-lasting FOSS, censorship resistance, decentralisation & privacy-principled technologist</div>
+              </div>
+            </a>
+            <a href="https://x.com/binji_x" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/binji.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">BINJI</div>
+                <div class="mt-1 text-sm text-mild">Ethereum Foundation</div>
+                <div class="mt-1 text-sm text-mild">Blends culture and communication around CROPS principles</div>
+              </div>
+            </a>
+            <a href="https://data-workers.org/about/team/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/Laurenz-Sachenbacher.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">Laurenz Sachenbacher</div>
+                <div class="mt-1 text-sm text-mild">Data Workers’ Inquiry</div>
+                <div class="mt-1 text-sm text-mild">Brings together experts in sociology, political science, philosophy to uncover the hidden labor behind AI</div>
+              </div>
+            </a>
+            <a href="https://x.com/lunar_mining" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/rachelroseoleary.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">RACHEL-ROSE O'LEARY</div>
+                <div class="mt-1 text-sm text-mild">DarkFi</div>
+                <div class="mt-1 text-sm text-mild">hacktivist accelerating anonymous engineering and it's cultural implications</div>
+              </div>
+            </a>
+            <a href="https://kyledenhartog.com" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/kyledenhartog.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">KYLE DEN HARTOG</div>
+                <div class="mt-1 text-sm text-mild">Brave</div>
+                <div class="mt-1 text-sm text-mild">Staff Cryptographic Security Engineer working on accessible privacy for millions of people</div>
+              </div>
+            </a>
+            <a href="https://x.com/ghappour" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/ahmedghappour.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">AHMED GHAPPOUR</div>
+                <div class="mt-1 text-sm text-mild">Flashbots</div>
+                <div class="mt-1 text-sm text-mild">Lawyer-technologist probing the legal edge of privacy, surveillance, and protocol design.</div>
+              </div>
+            </a>
+            <a href="https://x.com/SoosMate" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/mate-soos.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MATE SOOS</div>
+                <div class="mt-1 text-sm text-mild">Argot Collective</div>
+                <div class="mt-1 text-sm text-mild">Applied cryptography and verification researcher known for rigorous security engineering.</div>
+              </div>
+            </a>
+            <a href="https://x.com/ml_sudo" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/nl_sudo.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ml_sudo</div>
+                <div class="mt-1 text-sm text-mild">Electric Coin Co.</div>
+                <div class="mt-1 text-sm text-mild">Multiplier helping innovative projects & foundations ship their promises</div>
+              </div>
+            </a>
+            <a href="https://notechforapartheid.eu" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/eslem-demirel.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ESLEM DEMIREL</div>
+                <div class="mt-1 text-sm text-mild">No Tech for Apartheid</div>
+                <div class="mt-1 text-sm text-mild">Reclaiming tech via unionising tech workers</div>
+              </div>
+            </a>
+            <a href="https://notechforapartheid.eu" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/tobi.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">TOBI</div>
+                <div class="mt-1 text-sm text-mild">No Tech for Apartheid</div>
+                <div class="mt-1 text-sm text-mild">Reclaiming tech via unionising tech workers</div>
+              </div>
+            </a>
+            <a href="https://x.com/Kate_stapes" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/kate-stapleton.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">KATE STAPLETON</div>
+                <div class="mt-1 text-sm text-mild">Fhenix</div>
+                <div class="mt-1 text-sm text-mild">Experienced hacktivist making encrypted computation more approachable to people.</div>
+              </div>
+            </a>
+            <a href="https://x.com/web3privacy" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/joachim-schwerin.webp" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">DR JOACHIM SCHWERIN</div>
+                <div class="mt-1 text-sm text-mild">Economist</div>
+                <div class="mt-1 text-sm text-mild">Researcher (PhD TU Dresden) on tokenisation, Web3 and DAOs; privacy activist (Digital Freedom Declaration)</div>
+              </div>
+            </a>
+            <a href="https://lotti.xyz" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/laura-lotti.webp" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">LAURA LOTTI</div>
+                <div class="mt-1 text-sm text-mild">Other Internet Research Institute</div>
+                <div class="mt-1 text-sm text-mild">Researcher investigating networked organisations and the cultural economy of web3</div>
+              </div>
+            </a>
+            <a href="https://x.com/DrNickA" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/nick-almond.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">NICK ALMOND</div>
+                <div class="mt-1 text-sm text-mild">Jito</div>
+                <div class="mt-1 text-sm text-mild">Experienced DAO thinker on governance, infrastructure, and web3 incentives</div>
+              </div>
+            </a>
+            <a href="https://www.rileynwong.com" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/riley-wong.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">RILEY WONG</div>
+                <div class="mt-1 text-sm text-mild">Community Privacy Residency</div>
+                <div class="mt-1 text-sm text-mild">The Principal of Emergent Research and grad student at MIT, investigating privacy, governance, and data</div>
+              </div>
+            </a>
+            <a href="https://x.com/TBSocialist" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/josh-davila.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">JOSH DÁVILA</div>
+                <div class="mt-1 text-sm text-mild">Bread Coop</div>
+                <div class="mt-1 text-sm text-mild">Cooperative technologist building solidarity finance beyond extractive crypto models.</div>
+              </div>
+            </a>
+            <a href="https://x.com/callebtc" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/calle.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">CALLE</div>
+                <div class="mt-1 text-sm text-mild">Bitchat, Cashu</div>
+                <div class="mt-1 text-sm text-mild">Responsible for activating mesh communications for millions of people under pressure from Uganda to China</div>
+              </div>
+            </a>
+            <a href="https://x.com/AdamPeterBurns" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/adam-burns.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ADAM BURNS</div>
+                <div class="mt-1 text-sm text-mild">free2air, Dyne</div>
+                <div class="mt-1 text-sm text-mild">Connectivity builder linking resilient networks with free software tools.</div>
+              </div>
+            </a>
+            <a href="https://x.com/peter_szilagyi" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/peter-szilagyi.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">Péter Szilágyi</div>
+                <div class="mt-1 text-sm text-mild">Dark Bio</div>
+                <div class="mt-1 text-sm text-mild">Making genomics cypherpunk</div>
+              </div>
+            </a>
+            <a href="https://x.com/zmanian" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/Zaki-Manian.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">Zaki Manian</div>
+                <div class="mt-1 text-sm text-mild">Sovright</div>
+                <div class="mt-1 text-sm text-mild">focus on civil liberties and general privacy)</div>
+              </div>
+            </a>
+            <a href="https://poeticte.ch" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/david-dashyan.jpeg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">David Dashyan</div>
+                <div class="mt-1 text-sm text-mild">Poetic Technologies</div>
+                <div class="mt-1 text-sm text-mild">engineer focused on software supply chain security</div>
+              </div>
+            </a>
+            <a href="https://grapheneos.org" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/spring-onion.png" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">SPRING-ONION</div>
+                <div class="mt-1 text-sm text-mild">GrapheneOS</div>
+                <div class="mt-1 text-sm text-mild">Brings deGoogle OS to the people</div>
+              </div>
+            </a>
+            <a href="https://shushugah.com" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/yonatan-miller.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">YONATAN MILLER</div>
+                <div class="mt-1 text-sm text-mild">Tech Workers Coalition Berlin</div>
+                <div class="mt-1 text-sm text-mild">Community organizer focused on tech workers solidarity</div>
+              </div>
+            </a>
+            <a href="https://x.com/kassandraETH" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/kassandra.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">KASSANDRA</div>
+                <div class="mt-1 text-sm text-mild">Kohaku</div>
+                <div class="mt-1 text-sm text-mild">Activist-developer focused on censorship-resistant finance</div>
+              </div>
+            </a>
+            <a href="https://x.com/hellais" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/arturofilastro.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ARTURO FILASTÒ</div>
+                <div class="mt-1 text-sm text-mild">OONI</div>
+                <div class="mt-1 text-sm text-mild">Works on open-data measuring internet censorship</div>
+              </div>
+            </a>
+            <a href="https://x.com/_wjth" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/max-hampshire.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">MAX HAMPSHIRE</div>
+                <div class="mt-1 text-sm text-mild">Nym</div>
+                <div class="mt-1 text-sm text-mild">DevRel closely working with communities & organisations building on top of mixnet</div>
+              </div>
+            </a>
+            <div class="hover:bg-white hover:text-black person-item border border-white/30">
+              <div>
+                <img src="./img/speakers-2026/daniel-calderon1.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">DANIEL CALDERON</div>
+                <div class="mt-1 text-sm text-mild">Independent Researcher</div>
+                <div class="mt-1 text-sm text-mild">Working on privacy tech where protocol design meets politics.</div>
+              </div>
+            </div>
+          <a href="https://www.linkedin.com/in/bradleyroyes/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div>
+              <img src="./img/speakers-2026/bradley-royes.png" alt="speaker" class="aspect-square object-cover w-full">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">BRADLEY CLARK ROYES</div>
+              <div class="mt-1 text-sm text-mild">Foresight Institute</div>
+              <div class="mt-1 text-sm text-mild">Building out Foresight Institute’s first European AI Node in central Berlin.</div>
+            </div>
+            </a>
+            <a href="https://x.com/JakeHartnell" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div>
+              <img src="./img/speakers-2026/jake-hartnell.jpg" alt="speaker" class="aspect-square object-cover w-full">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">JAKE HARTNELL</div>
+              <div class="mt-1 text-sm text-mild">Layer</div>
+              <div class="mt-1 text-sm text-mild">Verifiable off-chain compute meets decentralised coordination</div>
+            </div>
+            </a>
+           <a href="https://bsky.app/profile/raphaelrobert.bsky.social" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div>
+              <img src="./img/speakers-2026/raphael-robert.jpg" alt="speaker" class="aspect-square object-cover w-full">
+             </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">RAPHAEL ROBERT</div>
+                <div class="mt-1 text-sm text-mild">Phoenix R&D</div>
+                <div class="mt-1 text-sm text-mild">co-author of the Messaging Layer Security (MLS) protocol and helped initiate the working group More Instant Messaging Interoperability (MIMI)</div>
+              </div>
+             </a>
+            <a href="https://x.com/suji_yan" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/suji-yan.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">SUJI YAN</div>
+    <div class="mt-1 text-sm text-mild">Mask Network / Lens</div>
+    <div class="mt-1 text-sm text-mild">Founder of Mask Network and contributor to Lens. Building decentralized social, user-owned identity, and privacy infrastructure for a freer internet.</div>
+  </div>
+</a>
+
+<a href="https://x.com/nikoline_nik" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/nikoline.png" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">NIKOLINE ARNS</div>
+    <div class="mt-1 text-sm text-mild">HUBS Network</div>
+    <div class="mt-1 text-sm text-mild">Governance designer, civic-tech entrepreneur, and founder of HUBS Network — connecting hacker spaces, cultural centers, and regenerative communities through decentralized coordination.</div>
+  </div>
+</a>
+
+<a href="https://x.com/politics4tmrw" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/caroline-paulick-thiel.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">CAROLINE PAULICK-THIEL</div>
+    <div class="mt-1 text-sm text-mild">Politics for Tomorrow</div>
+    <div class="mt-1 text-sm text-mild">Co-founder of Politics for Tomorrow. Working on democratic innovation, public sector transformation, participatory governance, and human-centered systems design.</div>
+  </div>
+</a>
+            <a href="https://x.com/syntonyy" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+             <div>
+              <img src="./img/speakers-2026/zimt.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+               <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">ZIMT</div>
+                <div class="mt-1 text-sm text-mild">BlockchainGoc</div>
+                <div class="mt-1 text-sm text-mild">Crypto lawyer and systems thinker researching governance, decentralization, and regulatory infrastructure.</div>
+              </div>
+              </a>
+            <a href="https://x.com/liz315" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+             <div>
+              <img src="./img/speakers-2026/lizsteininger.jpg" alt="speaker" class="aspect-square object-cover w-full">
+              </div>
+                <div class="pb-4 px-4">
+                 <div class="mt-4 speaker-name">LIZ STEININGER</div>
+                 <div class="mt-1 text-sm text-mild">Least Authority, Private Storage</div>
+                 <div class="mt-1 text-sm text-mild">Security expert auditing and building privacy-first infrastructure for decentralized systems.</div>
+              </div>
+              </a>
+            <a href="https://www.linkedin.com/in/una-wang-36b56b22/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div>
+              <img src="./img/speakers-2026/una-wang.jpg" alt="speaker" class="aspect-square object-cover w-full">
+             </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name">UNA WANG</div>
+                <div class="mt-1 text-sm text-mild">ETHZurich</div>
+                <div class="mt-1 text-sm text-mild">Researcher bridging academic rigor and emerging cryptographic systems at ETH Zurich.</div>
+              </div>
+             </a>
+<a href="https://x.com/zeligf" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/viktor-tron.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">VIKTOR TRON</div>
+    <div class="mt-1 text-sm text-mild">Swarm</div>
+    <div class="mt-1 text-sm text-mild">Building decentralized storage and communication infrastructure for a resilient, user-owned internet.</div>
+  </div>
+</a>  
+
+<a href="https://x.com/bezzenberger" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/luis-bezzenberger.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">LUIS BEZZENBERGER</div>
+    <div class="mt-1 text-sm text-mild">Shutter Network</div>
+    <div class="mt-1 text-sm text-mild">Working on threshold encryption and privacy-preserving infrastructure for fairer, more secure decentralized systems.</div>
+  </div>
+</a>
+  <a href="https://x.com/ontologymachine" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/beth-mccarthy.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">BETH MCCARTHY</div>
+    <div class="mt-1 text-sm text-mild">Web3Privacy Now</div>
+    <div class="mt-1 text-sm text-mild">Researcher and strategist exploring privacy, governance, and the social impacts of emerging technologies.</div>
+  </div>
+</a>
+
+<a href="https://x.com/nicksvyaznoy" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/mykola-siusko.png" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">MYKOLA SIUSKO</div>
+    <div class="mt-1 text-sm text-mild">Web3Privacy Now</div>
+    <div class="mt-1 text-sm text-mild">Building community and advocacy around privacy, cypherpunk culture, and decentralized public infrastructure.</div>
+  </div>
+</a>
+
+
+<a href="https://www.ffconsulting.org/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/igor-mandrigin.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">IGOR MANDRIGIN</div>
+    <div class="mt-1 text-sm text-mild">Gateway.fm / FF Consulting</div>
+    <div class="mt-1 text-sm text-mild">Infrastructure builder working on resilient blockchain systems, node operations, and decentralized networks.</div>
+  </div>
+</a>
+<a href="https://x.com/PG_CDG" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/pg.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">PIERGIORGIO CATTI DE GASPERI</div>
+    <div class="mt-1 text-sm text-mild">Web3Privacy Now</div>
+    <div class="mt-1 text-sm text-mild">Contributing to privacy advocacy, community building, and the cultural infrastructure of the cypherpunk movement.</div>
+  </div>
+</a>
+
+<a href="https://x.com/polymutex" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/polymutex.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">POLYMUTEX</div>
+    <div class="mt-1 text-sm text-mild">Walletbeat</div>
+    <div class="mt-1 text-sm text-mild">Mapping wallet privacy, security, and usability to help users understand the tools they rely on.</div>
+  </div>
+</a>
+
+<a href="https://bread.coop/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/francisco.png" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">FRANCISCO ROLOTTI</div>
+    <div class="mt-1 text-sm text-mild">Bread Cooperative</div>
+    <div class="mt-1 text-sm text-mild">Working on cooperative technology, collective ownership, and digital infrastructure for community-led economies.</div>
+  </div>
+</a>
+
+<a href="https://x.com/bertmangil" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/gilberto-morishaw.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">GILBERTO MORISHAW</div>
+    <div class="mt-1 text-sm text-mild">Morishaw LLC</div>
+    <div class="mt-1 text-sm text-mild">Building at the intersection of cooperative systems, technology, and community-owned digital infrastructure.</div>
+  </div>
+</a>
+<a href="https://www.linkedin.com/in/anna-thieser-b40a2a140" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/anna-thieser.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">ANNA THIESER</div>
+    <div class="mt-1 text-sm text-mild">Columbia University</div>
+    <div class="mt-1 text-sm text-mild">Researching the social, political, and institutional dimensions of emerging digital technologies.</div>
+  </div>
+</a>
+
+<a href="https://in.linkedin.com/in/vijaykrishnavanshi" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/vijay-krishnavanshi.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">VIJAY KRISHNAVANSHI</div>
+    <div class="mt-1 text-sm text-mild">Fileverse</div>
+    <div class="mt-1 text-sm text-mild">Building privacy-first collaboration tools for decentralized teams, communities, and digital organizations.</div>
+  </div>
+</a>
+
+            <a href="https://www.disruptionlab.org/team" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/jonas-frankki.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">JONAS FRANKKI</div>
+    <div class="mt-1 text-sm text-mild">Disruption Network Lab</div>
+    <div class="mt-1 text-sm text-mild">Creative producer, designer, and researcher shaping critical conversations on technology, power, media, and digital culture.</div>
+  </div>
+</a>
+          <a href="https://de.linkedin.com/in/mbarispaksoy" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/baris-pakoy.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">BARIŞ PAKSOY</div>
+    <div class="mt-1 text-sm text-mild">Kara Kutu / CORRECTIV.Exile</div>
+    <div class="mt-1 text-sm text-mild">Building censorship-resistant archives and tools for preserving journalism, memory, and media freedom.</div>
+  </div>
+</a>
+
+<a href="https://x.com/JoinFutura" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/chris-haug.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">CHRIS HAUG</div>
+    <div class="mt-1 text-sm text-mild">Futura</div>
+    <div class="mt-1 text-sm text-mild">Building tools and communities for new forms of coordination, digital ownership, and collective action.</div>
+  </div>
+</a>
+
+<a href="https://moistcryptography.com" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/moistcryptography.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">MOISTCRYPTOGRAPHY</div>
+    <div class="mt-1 text-sm text-mild">Artist Collective</div>
+    <div class="mt-1 text-sm text-mild">Exploring cryptography, identity, intimacy, and networked culture through experimental artistic practice.</div>
+  </div>
+</a>
+
+<a href="https://www.barbican.org.uk/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/susanna-davies-crook.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">SUSANNA DAVIES-CROOK</div>
+    <div class="mt-1 text-sm text-mild">Barbican Centre</div>
+    <div class="mt-1 text-sm text-mild">Curating public programmes at the intersection of art, technology, culture, and critical civic imagination.</div>
+  </div>
+</a>
+
+<a href="https://mastodon.world/@reclaimed_alicma" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/alistair-alexander.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">ALISTAIR ALEXANDER</div>
+    <div class="mt-1 text-sm text-mild">reclaimed.systems</div>
+    <div class="mt-1 text-sm text-mild">Researching the ecological and political consequences of digital infrastructure through art, technology, and public engagement.</div>
+  </div>
+</a>
+              <a href="https://x.com/cc03668" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/nicole-yeh.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">NICOLE YEH</div>
+    <div class="mt-1 text-sm text-mild">Ethereum Foundation</div>
+    <div class="mt-1 text-sm text-mild">Supporting ecosystem growth, coordination, and community initiatives across Ethereum’s global network.</div>
+  </div>
+</a>
+
+<a href="https://github.com/serinko" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/serinko.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">SERINKO</div>
+    <div class="mt-1 text-sm text-mild">Nym</div>
+    <div class="mt-1 text-sm text-mild">DevRel and privacy advocate focused on network-level privacy, mixnets, and censorship-resistant communications infrastructure.</div>
+  </div>
+</a>
+  
+<a href="https://x.com/colludingnode" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/connor.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">CONNOR O'HARA</div>
+    <div class="mt-1 text-sm text-mild">Independent Researcher</div>
+    <div class="mt-1 text-sm text-mild">Exploring coordination systems, governance, and the social dynamics of decentralized networks.</div>
+  </div>
+</a>
+
+<a href="https://www.linkedin.com/in/roseregina/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/Rose Regina Lawrence.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">ROSE REGINA LAWRENCE</div>
+    <div class="mt-1 text-sm text-mild">Open Archive</div>
+    <div class="mt-1 text-sm text-mild">Investigating security, digital rights, and the human impact of emerging technologies.</div>
+  </div>
+</a>
+
+<a href="https://www.researchgate.net/profile/Kimmo-Siren" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/kimmo.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">KIMMO SIRÉN</div>
+    <div class="mt-1 text-sm text-mild">Orb, Lens, Mask Network</div>
+    <div class="mt-1 text-sm text-mild">Researching digital identity, decentralized social systems, and user-owned online experiences.</div>
+  </div>
+</a>
+
+<a href="https://be.linkedin.com/in/krisdecoodt" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/kris.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">KRIS DECOODT</div>
+    <div class="mt-1 text-sm text-mild">Logos</div>
+    <div class="mt-1 text-sm text-mild">Building tools and infrastructure for network states, digital sovereignty, and resilient communities.</div>
+  </div>
+</a>
+
+<a href="https://x.com/kosmostasis" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/koss.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">KOSS</div>
+    <div class="mt-1 text-sm text-mild">p2pmentor, dOrg</div>
+    <div class="mt-1 text-sm text-mild">Helping communities and organizations adopt decentralized governance and collaborative technologies.</div>
+  </div>
+</a>
+
+<a href="https://x.com/bastinjafari" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/bastin.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">BASTIN JAFARI</div>
+    <div class="mt-1 text-sm text-mild">MIND Foundation, RadicalxChange Berlin</div>
+    <div class="mt-1 text-sm text-mild">Exploring collective intelligence, democratic innovation, and new forms of social coordination.</div>
+  </div>
+</a>
+
+<a href="https://www.fiff.de/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/rainer.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">RAINER REHAK</div>
+    <div class="mt-1 text-sm text-mild">Forum Computer Professionals for Peace and Societal Responsibility (FIfF)</div>
+    <div class="mt-1 text-sm text-mild">Researching technology governance, surveillance, and the societal impact of digital systems.</div>
+  </div>
+</a>
+
+<a href="https://www.linkedin.com/in/phakin-n/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/phakin.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">PHAKIN NIMMANNORRAWONG</div>
+    <div class="mt-1 text-sm text-mild">St John's College, University of Cambridge</div>
+    <div class="mt-1 text-sm text-mild">Studying governance, institutions, and the future of technology-enabled societies.</div>
+  </div>
+</a>
+
+<a href="https://www.linkedin.com/in/paulmccloud/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/paul.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">PAUL MCCLOUD</div>
+    <div class="mt-1 text-sm text-mild">Traditional Dream Factory</div>
+    <div class="mt-1 text-sm text-mild">Working across storytelling, culture, and technology to imagine alternative futures.</div>
+  </div>
+</a>
+
+<a href="https://www.linkedin.com/in/gmaueler/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/guil.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">GUIL MAUELER</div>
+    <div class="mt-1 text-sm text-mild">Regens Unite</div>
+    <div class="mt-1 text-sm text-mild">Building regenerative communities and systems for collective resilience and long-term stewardship.</div>
+  </div>
+</a>
+
+<a href="https://x.com/0xbagelface" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/bagelface.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">BAGELFACE</div>
+    <div class="mt-1 text-sm text-mild">Bread Coop</div>
+    <div class="mt-1 text-sm text-mild">Exploring cooperative ownership, digital commons, and community-driven infrastructure.</div>
+  </div>
+</a>
+
+<a href="https://it.linkedin.com/in/gianmarco-cristofari-162077167" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/gianmarco.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">GIANMARCO CRISTOFARI</div>
+    <div class="mt-1 text-sm text-mild">Università degli Studi di Palermo</div>
+    <div class="mt-1 text-sm text-mild">Researching digital governance, privacy, and the social implications of emerging technologies.</div>
+  </div>
+</a>
+
+<a href="https://linktr.ee/mihosoon" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/miho.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">MIHO SOON</div>
+    <div class="mt-1 text-sm text-mild">Money Trauma</div>
+    <div class="mt-1 text-sm text-mild">Working across art, technology, and activism to examine infrastructures of communication and power.</div>
+  </div>
+</a>
+
+<a href="https://de.linkedin.com/in/ela-kagel-a09459111" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/ela.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">ELA KAGEL</div>
+    <div class="mt-1 text-sm text-mild">Platform Coops eG</div>
+    <div class="mt-1 text-sm text-mild">Advocating for cooperative ownership models and democratic digital platforms.</div>
+  </div>
+</a>
+
+<a href="https://de.linkedin.com/in/andreasarnold1" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/andreas.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">ANDREAS ARNOLD</div>
+    <div class="mt-1 text-sm text-mild">Platform Coops eG</div>
+    <div class="mt-1 text-sm text-mild">Building cooperative alternatives to extractive digital platforms and online services.</div>
+  </div>
+</a>
+
+<a href="https://x.com/robdotrego" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/robert.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">ROBERT DE GROOT</div>
+    <div class="mt-1 text-sm text-mild">Web3Privacy Now</div>
+    <div class="mt-1 text-sm text-mild">Supporting privacy-focused communities, events, and ecosystem coordination across Europe.</div>
+  </div>
+</a>
+
+<a href="https://www.justinshenk.com/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/justin.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">JUSTIN SHENK</div>
+    <div class="mt-1 text-sm text-mild">Independent Researcher</div>
+    <div class="mt-1 text-sm text-mild">Exploring artificial intelligence, human flourishing, and the future relationship between technology and society.</div>
+  </div>
+</a>
+            <a href="https://freedom.baby" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/meinhard.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">MEINHARD BENN</div>
+    <div class="mt-1 text-sm text-mild">Freedom Browser</div>
+    <div class="mt-1 text-sm text-mild">Building privacy-first browsing infrastructure focused on digital sovereignty, autonomy, and user control.</div>
+  </div>
+</a>
+
+<a href="XXX" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+  <div>
+    <img src="./img/speakers-2026/peter.jpg" alt="speaker" class="aspect-square object-cover w-full">
+  </div>
+  <div class="pb-4 px-4">
+    <div class="mt-4 speaker-name">PETER</div>
+    <div class="mt-1 text-sm text-mild">ChainSafe Systems</div>
+    <div class="mt-1 text-sm text-mild">CTO of ChainSafe Systems, building open-source protocol infrastructure across Ethereum, Filecoin, Polkadot, and decentralized networks.</div>
+  </div>
+</a>
+
+            <div class="person-item border border-white/30">
+              <div>
+                <img src="https://congress.web3privacy.info/img/features/3.webp" alt="More speakers coming soon" class="aspect-square object-cover w-full">
+              </div>
+              <div class="pb-4 px-4">
+                <div class="mt-4 speaker-name" style="color: rgba(255,255,255,0.4);">MORE SPEAKERS<br>ANNOUNCED SOON</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-10 mb-4">
+          <a href="https://talx.dod.ngo/neocypherpunk-summit-2026/cfp" class="feature-btn" target="_blank">Apply to speak →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+
+      <!-- What is Neocypherpunk Section -->
+      <section class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <h2 class="testimonials-title text-center">What is Neocypherpunk?</h2>
+        </div>
+        <div class="mx-auto max-w-4xl text-center">
+          <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85);">
+            The cypherpunk movement, rooted in Eric Hughes' 1993 manifesto, held that cryptography is a political act: writing code to protect privacy is itself resistance to centralized power. That conviction produced PGP, Tor, BitTorrent, and ultimately Bitcoin and Ethereum. But its emphasis was on the sovereign individual, the lone cryptographer building tools in defiance of the state.
+          </p>
+          <p class="text-lg mt-4" style="line-height: 1.7; color: rgba(255,255,255,0.85);">
+            Neocypherpunk carries that conviction forward while expanding who it's for. Where the original cypherpunks built for rugged individuals, neocypherpunk insists that privacy must be practiced collectively to be sustained. Encryption, open protocols, and decentralized infrastructure are shared resources, maintained and defended by communities. The goal is not withdrawal from public life but building the conditions under which movements and ordinary people can communicate, organize, and hold power to account without being surveilled, silenced, or captured.
+          </p>
+          <p class="text-lg mt-4" style="line-height: 1.7; color: rgba(255,255,255,0.85);">
+            Discover more about the neocypherpunk movement in essays by <a class="underline external" href="https://vitalik.eth.limo/general/2023/12/28/cypherpunk.html" target="_blank" rel="noopener noreferrer" style="color: rgba(255,255,255,0.7);">Vitalik Buterin</a> and <a class="underline external" href="https://www.projectglitch.xyz/p/what-in-the-world-is-a-neo-cypherpunk" target="_blank" rel="noopener noreferrer" style="color: rgba(255,255,255,0.7);">Project Glitch</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- About Funkhaus Section -->
+      <section class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <h2 class="testimonials-title text-center">About Funkhaus</h2>
+        </div>
+        <div class="mx-auto max-w-6xl venue-layout">
+          <div class="venue-images-stack">
+            <img src="./img/saal1.jpg" alt="Funkhaus Saal 1" class="rounded venue-img" onmouseenter="this.style.filter='grayscale(0%)'" onmouseleave="this.style.filter='grayscale(100%)'">
+            <img src="./img/funkhaus2.webp" alt="Funkhaus Berlin" class="rounded venue-img" onmouseenter="this.style.filter='grayscale(0%)'" onmouseleave="this.style.filter='grayscale(100%)'">
+          </div>
+          <div class="venue-text">
+            <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85);">
+              Funkhaus Berlin was built in the early 1950s as the DDR's broadcasting headquarters, designed by Franz Ehrlich, a Bauhaus-trained architect and communist who had been imprisoned in Buchenwald for his antifascist activity.
+            </p>
+            <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85); margin-top: 1rem;">
+              The DDR treated it as a demonstration of cultural ambition, marrying Bauhaus functionality with monumental Soviet-era scale: Saal 1 remains the largest purpose-built recording studio in the world, with house-in-house construction so precise that even overhead aircraft could not be heard inside.
+            </p>
+            <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85); margin-top: 1rem;">
+              Artists including Aphex Twin, Nils Frahm, and Depeche Mode have performed and recorded here.
+            </p>
+            <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85); margin-top: 1rem;">
+              At Funkhaus, the medium is the message, inviting guests inside its sonically optimized architecture to experience the dissonance and interdependence between communication and control that informs Neocypherpunk.
+            </p>
+            <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85); margin-top: 1rem;">
+              Thank you to the Funkhaus team and Zuberlin for hosting us here!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Donors Section -->
+      <div id="partners" class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <div class="testimonials-title">Donors</div>
+          <div class="display-md text-mild mt-4">We are grateful for your generous support of Web3Privacy Now</div>
+        </div>
+        <div class="grid gap-4 grid-cols-2 md:grid-cols-4 lg:grid-cols-4 mx-auto" style="max-width: 1100px;">
+          <a href="https://www.protocol.ai/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/sponsors-2026/protocol-labs.png" alt="Protocol Labs" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">PROTOCOL LABS</div>
+              <div class="mt-1 text-sm text-mild">@protocollabs</div>
+            </div>
+          </a>
+          <a href="https://www.ethswarm.org/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/sponsors-2026/swarm.png" alt="Swarm" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">SWARM</div>
+              <div class="mt-1 text-sm text-mild">@ethswarm</div>
+            </div>
+          </a>
+          <a href="https://logos.co/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/logos-logo-new.jpg" alt="Logos" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">LOGOS</div>
+              <div class="mt-1 text-sm text-mild">@Logos_network</div>
+            </div>
+          </a>
+          <a href="https://z.cash/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/zcash.png" alt="Logos" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">ZCASH</div>
+              <div class="mt-1 text-sm text-mild">@Zcash</div>
+            </div>
+          </a>
+          <a href="https://radicle.xyz/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/sponsors-2026/radicle.png" alt="Radicle" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">RADICLE</div>
+              <div class="mt-1 text-sm text-mild">@raaboricle</div>
+            </div>
+          </a>
+          <a href="https://beldex.io/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/speakers-2026/beldex.png" alt="Beldex" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">BELDEX</div>
+              <div class="mt-1 text-sm text-mild">@BeldexCoin</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Partners Section -->
+      <div id="partners-orgs" class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <div class="testimonials-title">Partners</div>
+          <div class="display-md text-mild mt-4">Thank you for your trust, care and collaboration</div>
+        </div>
+        <div class="grid gap-4 grid-cols-2 md:grid-cols-4 lg:grid-cols-4 mx-auto" style="max-width: 1100px;">
+          <a href="https://ethereum.foundation/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/sponsors-2026/ethereumeverywhere.png" alt="Ethereum Everywhere" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">ETHEREUM EVERYWHERE</div>
+              <div class="mt-1 text-sm text-mild">@EFetheverywhere</div>
+            </div>
+          </a>
+          <a href="https://dyne.org/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/sponsors-2026/dyne.webp" alt="Dyne.org" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">DYNE.ORG</div>
+              <div class="mt-1 text-sm text-mild">@DaboraOrg</div>
+            </div>
+          </a>
+          <a href="https://consensys.io/diligence" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/consensys-diligence.webp" alt="Consensys Diligence" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">CONSENSYS DILIGENCE</div>
+              <div class="mt-1 text-sm text-mild">@ConsenSysAudits</div>
+            </div>
+          </a>
+          <a href="https://brave.com/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/brave.png" alt="Brave" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">BRAVE</div>
+              <div class="mt-1 text-sm text-mild">@brave</div>
+            </div>
+          </a>
+          <a href="https://www.torproject.org/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/tor.jpg" alt="Tor Project" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">TOR PROJECT</div>
+              <div class="mt-1 text-sm text-mild">@torproject</div>
+            </div>
+          </a>
+          <a href="https://www.gnosis.io/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/sponsors-2026/gnosis.png" alt="Gnosis" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">GNOSIS</div>
+              <div class="mt-1 text-sm text-mild">@GnosisDAO</div>
+            </div>
+          </a>
+          <a href="https://www.funkhaus-berlin.net/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/sponsors-2026/funkhaus.png" alt="Funkhaus Berlin" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">FUNKHAUS</div>
+              <div class="mt-1 text-sm text-mild">@funkaborlin</div>
+            </div>
+          </a>
+          <a href="https://zuberlin.com/" target="_blank" class="hover:bg-white hover:text-black person-item border border-white/30">
+            <div class="p-4">
+              <img src="./img/zuberlin.png" alt="ZuBerlin" class="aspect-[16/11] w-full h-full object-contain">
+            </div>
+            <div class="pb-4 px-4">
+              <div class="mt-4 speaker-name">ZUBERLIN</div>
+              <div class="mt-1 text-sm text-mild">@ZuBerlin</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div id="cta-partner" class="text-center" style="margin-top: var(--section-gap);">
+            <div class="cta-partner-content">
+              <p class="cta-partner-description">Support key privacy & digital rights event</p>
+              <div>
+                <a href="https://tally.so/r/mVxvgN" target="_blank" class="team-badge">Become a Partner</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      
+      <!-- Previous Events Section -->
+      <div id="previous-events" class="text-white bg-black px-4" style="margin-top: var(--section-gap);">
+        <h2 class="testimonials-title text-center" style="margin-bottom: var(--section-title-gap);">Previous Events</h2>
+        <div>
+          <div class="grid gap-2 grid-cols-2 md:grid-cols-4 lg:grid-cols-3 xl:grid-cols-3">
+            <div class="person-item">
+              <img src="./img/event1.jpg" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/congress-promo1.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/speaking-3.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event4.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event5.jpeg" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event6.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event2.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event3.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event7.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event8.jpg" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event11.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+            <div class="person-item">
+              <img src="./img/event12.png" alt="vibes" class="aspect-square object-cover w-full rounded-xl">
+            </div>
+          </div>
+        </div>
+        <!-- 2025 Edition badge -->
+        <div class="hero-badge-wrap" style="text-align: center; margin-top: 2rem;">
+          <a href="https://youtu.be/97-qkXRmMlk" target="_blank" rel="noopener noreferrer" class="hero-badge">
+            <div class="play-icon">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <span>2025 Edition</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Tickets Section -->
+      <div id="tickets" class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <div class="testimonials-title">Tickets</div>
+        </div>
+        
+        <div class="text-center">
+          <h2 class="testimonials-title">
+            <a href="https://luma.com/f47k4xnd" style="color: var(--brand-white); text-decoration: none;">Free access via registration</a>
+          </h2>
+          <div class="text-2xl mt-5 uppercase">
+            <a href="https://luma.com/f47k4xnd">$ 0</a>
+          </div>
+          <ul class="mt-8 text-center px-6">
+            <li class="mb-2 pl-2 text-sm"><a href="https://luma.com/f47k4xnd">All talks &amp; panels</a></li>
+            <li class="mb-2 pl-2 text-sm"><a href="https://luma.com/f47k4xnd">Food and drinks included</a></li>
+            <li class="mb-2 pl-2 text-sm"><a href="https://luma.com/f47k4xnd">Build a community of practice<br> around cypherpunk values</a></li>
+          </ul>
+        </div>
+        <div class="text-center mt-6">
+          <a class="team-badge" target="_blank" href="https://luma.com/f47k4xnd">Register here</a>
+        </div>
+      </div>
+      <!-- Team Section -->
+      <div id="team" class="team-showcase">
+        <div class="testimonials-title">Our Team</div>
+        <!-- Team Grid -->
+        <div class="team-grid">
+          <!-- Row 1 -->
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/mykola.png" alt="Mykola">
+            </div>
+            <h3 class="team-name">Mykola x Leadership</h3>
+            <a href="https://x.com/nicksvyaznoy" target="_blank" class="team-handle">@nicksvyaznoy</a>
+          </div>
+
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/pg1.png" alt="PG">
+            </div>
+            <h3 class="team-name">PG x Partnerships</h3>
+            <a href="https://x.com/PG_CDG" target="_blank" class="team-handle">@PG_CDG</a>
+          </div>
+
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/beth.jpg" alt="Beth">
+            </div>
+            <h3 class="team-name">Beth x Program Direction</h3>
+            <a href="https://x.com/ontologymachine" target="_blank" class="team-handle">@ontologymachine</a>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/teresa.jpg" alt="Teresa">
+            </div>
+            <h3 class="team-name">Teresa x Design</h3>
+            <a href="https://www.teresaneppi.com/" target="_blank" class="team-handle">teresaneppi.com</a>
+          </div>
+
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/coinmandeer.png" alt="Coinmandeer">
+            </div>
+            <h3 class="team-name">Coinmandeer x Design</h3>
+            <a href="https://x.com/KeenOfCoin" target="_blank" class="team-handle">@KeenOfCoin</a>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/robert.png" alt="Robert">
+            </div>
+            <h3 class="team-name">Robert x Community</h3>
+            <a href="https://x.com/robdotrego" target="_blank" class="team-handle">@robdotrego</a>
+          </div>
+
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/babybit.jpeg" alt="Federico">
+            </div>
+            <h3 class="team-name">Federico x AV Delivery</h3>
+            <a href="https://x.com/BabyBitProd" target="_blank" class="team-handle">@BabyBitProd</a>
+          </div>
+
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/jensei.jpg" alt="Jensei">
+            </div>
+            <h3 class="team-name">Jensei x Free Software Fit</h3>
+            <a href="https://x.com/jensei_" target="_blank" class="team-handle">@jensei_</a>
+          </div>
+
+          <div class="team-member">
+            <div class="team-avatar">
+              <img src="./img/daniel.jpg" alt="Dani">
+            </div>
+            <h3 class="team-name">Dani x Operations</h3>
+            <a href="https://x.com/danisaturn" target="_blank" class="team-handle">@danisaturn</a>
+          </div>
+        </div>
+        <div class="text-center" style="margin: var(--section-gap) 0;">
+          <a href="https://web3privacy.info/about/" target="_blank" class="team-badge">About Us</a>
+        </div>
+      </div>
+      <!-- Volunteer Section -->
+      <section id="volunteer-section" class="volunteer-section bg-black text-white px-4" style="margin-top: 0;">
+        <div class="max-w-6xl mx-auto">
+          <!-- Header -->
+          <div class="text-center mb-6">
+            <h2 class="testimonials-title text-center">
+              Volunteer With Us
+            </h2>
+            <p class="body-lg text-white/80 mb-4 max-w-4xl mx-auto">
+              Help host 1,000+ people exploring privacy, decentralization, and resistance in Berlin.
+            </p>
+            <p class="body-lg text-white/80 max-w-4xl mx-auto">
+              Our volunteers are the backbone of the Neocypherpunk Summit. You make it happen.
+            </p>
+          </div>
+          <!-- Call to Action -->
+          <div class="text-center">
+            <a href="https://tally.so/r/3lLqKo"
+              class="team-badge" target="_blank">
+              Apply Now
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <div id="testimonials" class="testimonials-section">
+        <div class="testimonials-container">
+          <div class="testimonials-header">
+            <h2 class="testimonials-title">What Our Community Says</h2>
+          </div>
+          
+          <div class="testimonials-grid">
+            <!-- Featured 1: Andy Guzmán -->
+            <div class="testimonial-card">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  We need to rediscover the heart of crypto; our true origins, goals and values. Understand that changing the present and building the future are possible.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <img src="./img/andy.jpg" alt="Andy Guzmán">
+                  </div>
+                  <div class="author-info">
+                    <div class="author-name">Andy Guzmán</div>
+                    <div class="author-title">Lead at PSE</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Featured 2: Jaya -->
+            <div class="testimonial-card">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Happy birthday to Web3 Privacy Now! You are incredibly important as an independent industry body - with research projects and reports providing an essential overview and benchmarking of development of Web3 privacy software. Continue your good work of undoing the surveillance driven digital economy and advocating for privacy as a fundamental human right!
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <img src="./img/jaya.jpg" alt="Jaya">
+                  </div>
+                  <div class="author-info">
+                    <div class="author-name">Jaya</div>
+                    <div class="author-title">Nym</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Featured 3: Will Scott -->
+            <div class="testimonial-card">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Having an identity to rally around is critical for change. In 2 years, web3privacy now has become that identity for the importance of privacy in all forms.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <img src="./img/will.png" alt="Will Scott">
+                  </div>
+                  <div class="author-info">
+                    <div class="author-name">Will Scott</div>
+                    <div class="author-title">Filecoin</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hidden testimonials -->
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  If you care about civil liberties and privacy issues Cypherpunk Neocypherpunk Summit is the place to be, it is by far the best congregation of like-minded people in Crypto who care.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/jarrad.png" alt="Jarrad"></div>
+                  <div class="author-info">
+                    <div class="author-name">Jarrad Hope</div>
+                    <div class="author-title">Logos</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Tired of marketing fluff or VC posturing? Good. You won't find any of that here. The Cypherpunk Neocypherpunk Summit gathers the few who still remember why we started building decentralized tech in the first place.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/lefteris.png" alt="Lefteris Karapetsas"></div>
+                  <div class="author-info">
+                    <div class="author-name">Lefteris Karapetsas</div>
+                    <div class="author-title">Rotki</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Privacy is under threat, both from governments and from naive adoption of fully public Blockchain. The privacy Neocypherpunk Summit is a place to meet and strategize with people who are building and advocating to address that threat.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/peter.jpg" alt="Peter Van Valkenburgh"></div>
+                  <div class="author-info">
+                    <div class="author-name">Peter Van Valkenburgh</div>
+                    <div class="author-title">Coin Center</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  The Cypherpunk Neocypherpunk Summit is an important intervention in cryptographic culture, and one of the last havens in an increasingly foreclosed world.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/wassim.jpg" alt="Wassim"></div>
+                  <div class="author-info">
+                    <div class="author-name">Wassim</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Web3Privacy has provided an umbrella for builders in the space, where we can not only find each other through a list of great projects but also have had many gatherings to network and connect giving rise to wild collabs.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/lasha.png" alt="Lasha Antadze"></div>
+                  <div class="author-info">
+                    <div class="author-name">Lasha Antadze</div>
+                    <div class="author-title">Rarimo Protocol</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Privacy is a right of every human being, not a privilege. It's very important that there's such a great project as Web3Privacy and today it's turning 2 years old! Happy Birthday!
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/vlad.jpg" alt="Vladimir S."></div>
+                  <div class="author-info">
+                    <div class="author-name">Vladimir S.</div>
+                    <div class="author-title">@officer_cia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  W3N reminds us daily of why we are here. Privacy—a basic human right—beats at the heart of the cypherpunk ethos, the essence of everything worth building.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/kris.png" alt="Kris Is"></div>
+                  <div class="author-info">
+                    <div class="author-name">Kris Is</div>
+                    <div class="author-title">Gitcoin Citizen</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  I think what you do in holding a space for the question of freedom, digital privacy and direct action is of greatly importance, specially today.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/julio.png" alt="Julio Linares"></div>
+                  <div class="author-info">
+                    <div class="author-name">Julio Linares</div>
+                    <div class="author-title">Poetic Technologies</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Over the last two years, I mostly stepped away from crypto events, feeling disconnected from the nihilistic, short-term focus dominating much of the space. Then, almost a year ago, I found Web3PrivacyNow. They managed to amplify the cypherpunk voice within the cryptocurrency space, proving it's not just alive but growing stronger.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/eleftherios.png" alt="Eleftherios"></div>
+                  <div class="author-info">
+                    <div class="author-name">Eleftherios</div>
+                    <div class="author-title">Radicle</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  The whole narrative of web3 especially during global events was just about blockchains before Web3PrivacyNow. Over the last two years, Web3Privacy collective has built mainstream awareness about the essence of privacy and cypherpunk ethos in the Web3 ecosystem.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/guru.png" alt="Guru"></div>
+                  <div class="author-info">
+                    <div class="author-name">Guru</div>
+                    <div class="author-title">Waku</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Managing in a very real way to not only create and expand the tent of those involved in privacy development, but buy up and update the Cypherpunk ethos and what it means to work on meaningful parallel technologies.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/avatar.png" alt="Max"></div>
+                  <div class="author-info">
+                    <div class="author-name">Max</div>
+                    <div class="author-title">Nym</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Web3 provides a mechanism for intelligent cooperation among distributed entities; and central to the realisation of this vision, is the ability to do so privately.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/ying.png" alt="Ying Tong"></div>
+                  <div class="author-info">
+                    <div class="author-name">Ying Tong</div>
+                    <div class="author-title">Independent Applied Cryptographer</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  Privacy, censorship resistance, and verifiability are core to digital human rights—and essential for a more open, fair internet. Web3Privacy fights for these values, building tools and advocacy that give people real agency online.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/andrew.png" alt="Andrew Woo"></div>
+                  <div class="author-info">
+                    <div class="author-name">Andrew Woo</div>
+                    <div class="author-title">Protocol Labs</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card testimonial-hidden">
+              <div class="testimonial-content">
+                <div class="testimonial-quote">
+                  I've had the pleasure of watching this community develop over the last 2 years and participated in 3 of their events. Every one of them has had a unique vibe with deep critical thinking on the nature of the industry, with a strong practical advocacy for privacy technologies.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar"><img src="./img/almond.jpg" alt="Nick Almond"></div>
+                  <div class="author-info">
+                    <div class="author-name">Nick Almond</div>
+                    <div class="author-title">FactoryDAO</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Show more button -->
+          <div class="testimonials-show-more-container">
+            <button id="testimonials-show-more-btn" class="nav-button-minimal">
+              Show more testimonials
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- FAQ and Footer Wrapper -->
+      <div class="faq-footer-wrapper">
+      <!-- FAQ Section -->
+      <div id="faq" class="text-white px-4">
+        <h2 class="testimonials-title text-center">Frequently Asked Questions</h2>
+        <div class="faq-container mx-auto max-w-4xl">
+          
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <button class="faq-header" onclick="toggleFaq(1)">
+              <h3 class="faq-question">What is Web3Privacy Now?</h3>
+              <span class="faq-icon" id="faq-icon-1">+</span>
+            </button>
+            <div class="faq-content" id="faq-content-1">
+              <div class="faq-answer">
+                <p><a class="underline external" href="http://web3privacy.info/" target="_blank">Web3Privacy</a> is a grassroots collective empowering privacy &amp; freedom in the future web. We make privacy accessible for everyone, empowering people to learn and implement best practices effectively, and building bridges from web3 to the open web, institutions, and industry.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <button class="faq-header" onclick="toggleFaq(2)">
+              <h3 class="faq-question">Who is the event for?</h3>
+              <span class="faq-icon" id="faq-icon-2">+</span>
+            </button>
+            <div class="faq-content" id="faq-content-2">
+              <div class="faq-answer">
+                <p>Neocypherpunk Summit aims to encourage dialogue, skillsharing, fieldbuilding and community weaving between cross-disciplinary stakeholders exploring privacy from a plurality of perspectives. Whether you're an academic, activist, hacker or simply a human existing in 2026, we are all subject to the dynamics of surveillance and control that make privacy a human right, public good and vital topic to explore.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <button class="faq-header" onclick="toggleFaq(3)">
+              <h3 class="faq-question">How do I get to the venue?</h3>
+              <span class="faq-icon" id="faq-icon-3">+</span>
+            </button>
+            <div class="faq-content" id="faq-content-3">
+              <div class="faq-answer">
+                <p>The venue is <a class="underline external" href="https://www.funkhaus-berlin.net/" target="_blank" rel="noopener noreferrer">Funkhaus Berlin</a>. The address is Nalepastr. 18, 12459 Berlin, Germany (<a class="underline external" href="https://maps.app.goo.gl/DtkP94YSVuCFswws8?g_st=iw" target="_blank" rel="noopener noreferrer">Google Maps</a>)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <button class="faq-header" onclick="toggleFaq(4)">
+              <h3 class="faq-question">I have another question, where can I contact you?</h3>
+              <span class="faq-icon" id="faq-icon-4">+</span>
+            </button>
+            <div class="faq-content" id="faq-content-4">
+              <div class="faq-answer">
+                <p>You can contact the organizing team or the community around the event in our <a class="underline external" href="https://t.me/+DMkrxGNeJzYyYzM0" target="_blank">Telegram Community</a> or email us at <a class="underline external" href="mailto:events@web3privacy.info">events@web3privacy.info</a></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      </div>
+
+      <footer class="mobile-footer">
+        <div class="footer-inner">
+          <!-- Nav links -->
+          <nav class="footer-nav">
+            <a href="#speakers" class="footer-link">Speakers</a>
+            <a href="#tickets" class="footer-link">Tickets</a>
+            <a href="#partners" class="footer-link">Partners</a>
+            <a href="#team" class="footer-link">Team</a>
+            <a href="https://tally.so/r/3lLqKo" class="footer-link" target="_blank">Volunteer</a>
+          </nav>
+
+          <!-- Logo -->
+          <div class="footer-col-left">
+            <a href="https://web3privacy.info/" target="_blank" rel="noopener noreferrer">
+              <img src="./img/web3-privacylogo-horizontal.png" alt="Web3Privacy Now" style="width: 12rem;">
+            </a>
+          </div>
+
+          <!-- Socials -->
+          <div class="footer-social-icons">
+            <a href="https://t.me/+DMkrxGNeJzYyYzM0" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Telegram">
+              <img src="./img/telegram-1.svg" alt="Telegram" width="20" height="20">
+            </a>
+            <a href="https://twitter.com/web3privacy" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="X / Twitter">
+              <img src="./img/x.svg" alt="X / Twitter" width="20" height="20">
+            </a>
+            <a href="https://www.youtube.com/@Web3PrivacyNow" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.75 15.5V8.5l6 3.5-6 3.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </footer>
+
+
+    <script>
+      function toggleExpect(index) {
+        const content = document.getElementById(`expect-content-${index}`);
+        const icon = document.getElementById(`expect-icon-${index}`);
+
+        for (let i = 1; i <= 6; i++) {
+          if (i !== index) {
+            const otherContent = document.getElementById(`expect-content-${i}`);
+            const otherIcon = document.getElementById(`expect-icon-${i}`);
+            if (otherContent && otherIcon) {
+              otherContent.classList.remove('active');
+              otherIcon.classList.remove('active');
+              otherIcon.textContent = '+';
+            }
+          }
+        }
+
+        if (content && icon) {
+          const isActive = content.classList.contains('active');
+          if (isActive) {
+            content.classList.remove('active');
+            icon.classList.remove('active');
+            icon.textContent = '+';
+          } else {
+            content.classList.add('active');
+            icon.classList.add('active');
+            icon.textContent = '\u2212';
+          }
+        }
+      }
+
+      function toggleTheme(index) {
+        const content = document.getElementById(`theme-content-${index}`);
+        const icon = document.getElementById(`theme-icon-${index}`);
+
+        for (let i = 1; i <= 5; i++) {
+          if (i !== index) {
+            const otherContent = document.getElementById(`theme-content-${i}`);
+            const otherIcon = document.getElementById(`theme-icon-${i}`);
+            if (otherContent && otherIcon) {
+              otherContent.classList.remove('active');
+              otherIcon.classList.remove('active');
+              otherIcon.textContent = '+';
+            }
+          }
+        }
+
+        if (content && icon) {
+          const isActive = content.classList.contains('active');
+          if (isActive) {
+            content.classList.remove('active');
+            icon.classList.remove('active');
+            icon.textContent = '+';
+          } else {
+            content.classList.add('active');
+            icon.classList.add('active');
+            icon.textContent = '−';
+          }
+        }
+      }
+
+      function toggleFaq(index) {
+        const content = document.getElementById(`faq-content-${index}`);
+        const icon = document.getElementById(`faq-icon-${index}`);
+        
+        // Close all other FAQ items
+        for (let i = 1; i <= 4; i++) {
+          if (i !== index) {
+            const otherContent = document.getElementById(`faq-content-${i}`);
+            const otherIcon = document.getElementById(`faq-icon-${i}`);
+            if (otherContent && otherIcon) {
+              otherContent.classList.remove('active');
+              otherIcon.classList.remove('active');
+              otherIcon.textContent = '+';
+            }
+          }
+        }
+        
+        // Toggle current FAQ item
+        if (content && icon) {
+          const isActive = content.classList.contains('active');
+          
+          if (isActive) {
+            content.classList.remove('active');
+            icon.classList.remove('active');
+            icon.textContent = '+';
+          } else {
+            content.classList.add('active');
+            icon.classList.add('active');
+            icon.textContent = '−';
+          }
+        }
+      }
+
+
+      // Testimonials Show More functionality
+      function toggleTestimonials() {
+        const grid = document.querySelector('.testimonials-grid');
+        const hiddenTestimonials = document.querySelectorAll('.testimonial-hidden');
+        const showMoreBtn = document.getElementById('testimonials-show-more-btn');
+
+        if (hiddenTestimonials.length > 0) {
+          // Show hidden testimonials
+          hiddenTestimonials.forEach(testimonial => {
+            testimonial.classList.remove('testimonial-hidden');
+            testimonial.style.display = 'block';
+          });
+          grid.classList.add('testimonials-expanded');
+          showMoreBtn.textContent = 'Show Less Testimonials';
+        } else {
+          // Hide testimonials 5-19
+          const allTestimonials = document.querySelectorAll('.testimonial-card');
+          for (let i = 4; i < allTestimonials.length; i++) {
+            allTestimonials[i].classList.add('testimonial-hidden');
+            allTestimonials[i].style.display = 'none';
+          }
+          grid.classList.remove('testimonials-expanded');
+          showMoreBtn.textContent = 'Show More Testimonials';
+        }
+      }
+
+      // Initialize testimonials functionality
+      document.addEventListener('DOMContentLoaded', function() {
+        const showMoreBtn = document.getElementById('testimonials-show-more-btn');
+        if (showMoreBtn) {
+          showMoreBtn.addEventListener('click', toggleTestimonials);
+        }
+
+        // Close mobile menu when a nav link is clicked
+        document.querySelectorAll('.mobile-menu-panel a').forEach(function(link) {
+          link.addEventListener('click', function(e) {
+            var href = this.getAttribute('href');
+            if (href && href.startsWith('#')) {
+              e.preventDefault();
+              var target = document.querySelector(href);
+              if (target) target.scrollIntoView();
+            }
+            setTimeout(function() {
+              document.getElementById('mobile-menu-toggle').checked = false;
+            }, 50);
+          });
+        });
+      });
+      // Match hero-badge width to feature-btn on desktop
+      function matchBadgeWidth() {
+        const btn = document.querySelector('.hero-main .feature-btn');
+        const badge = document.querySelector('.hero-badge');
+        if (!btn || !badge) return;
+        if (window.innerWidth >= 768) {
+          badge.style.boxSizing = 'border-box';
+          badge.style.width = btn.offsetWidth + 'px';
+        } else {
+          badge.style.boxSizing = '';
+          badge.style.width = '';
+        }
+      }
+      matchBadgeWidth();
+      window.addEventListener('resize', matchBadgeWidth);
+    </script>
+  </body>
+</html>

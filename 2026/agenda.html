@@ -1,0 +1,392 @@
+<!-- v 1 of agenda page for Neocypherpunk Summit 2026 -->
+<!-- pretalx schedule widget embed: https://docs.pretalx.org/use/schedule/widget/ -->
+<!-- NOTE: not yet linked in the nav — preview only -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <link rel="icon" href="./favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta http-equiv="content-security-policy" content="script-src 'self' 'unsafe-inline'; connect-src 'self' https://talx.dod.ngo; img-src 'self' data: https://talx.dod.ngo; form-action 'self';">
+    <link href="./w3pevent.css?v=4" rel="stylesheet">
+    <style>
+      /* Scoped styling for the self-rendered agenda (room-column timeline) */
+      #agenda-root .agenda-day-title { font-size: 1.5rem; font-weight: 700; margin: 2.5rem 0 1.25rem; text-align: center; }
+      #agenda-root .agenda-scroll { overflow-x: auto; padding-bottom: 0.5rem; }
+      #agenda-root .agenda-grid { display: flex; min-width: max-content; }
+      #agenda-root .agenda-col { flex: 1 1 0; }
+      #agenda-root .agenda-gutter { flex: 0 0 3.5rem; }
+      #agenda-root .agenda-room-col { min-width: 220px; }
+      #agenda-root .agenda-col-head { height: 2.5rem; display: flex; align-items: center; justify-content: center; font-weight: 700; position: sticky; top: 0; }
+      #agenda-root .agenda-track { position: relative; border-left: 1px solid rgba(255,255,255,0.10); }
+      #agenda-root .agenda-gutter .agenda-track { border-left: none; }
+      #agenda-root .agenda-hour { position: absolute; left: 0; right: 0; border-top: 1px solid rgba(255,255,255,0.08); }
+      #agenda-root .agenda-hour-label { position: absolute; right: 0.4rem; transform: translateY(-0.6rem); font-size: 0.78rem; opacity: 0.55; font-variant-numeric: tabular-nums; }
+      #agenda-root .agenda-block { position: absolute; overflow: hidden; padding: 0.3rem 0.55rem; border: 1px solid rgba(255,255,255,0.18); border-radius: 0.6rem; background: rgba(124, 95, 196, 0.18); color: inherit; text-decoration: none; transition: background 0.15s ease, border-color 0.15s ease; }
+      #agenda-root a.agenda-block:hover { background: rgba(124, 95, 196, 0.35); border-color: rgba(255,255,255,0.45); z-index: 5; }
+      #agenda-root .agenda-block .b-title { font-size: 0.9rem; font-weight: 600; line-height: 1.2; margin: 0 0 0.12rem; }
+      #agenda-root .agenda-block .b-time { display: block; font-size: 0.72rem; opacity: 0.65; font-variant-numeric: tabular-nums; }
+      #agenda-root .agenda-block .b-spk { display: block; font-size: 0.76rem; opacity: 0.7; font-style: italic; margin-top: 0.1rem; }
+      /* Mobile room toggle — hidden on desktop, where all columns show side by side */
+      #agenda-root .agenda-room-toggle { display: none; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.25rem; }
+      #agenda-root .agenda-room-tab { padding: 0.4rem 1.1rem; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; font: inherit; font-size: 0.9rem; }
+      #agenda-root .agenda-room-tab.active { background: rgba(124, 95, 196, 0.4); border-color: rgba(255,255,255,0.5); }
+      @media (max-width: 640px) {
+        #agenda-root .agenda-room-toggle { display: flex; }
+        #agenda-root .agenda-grid { min-width: 0; }
+        #agenda-root .agenda-room-col { min-width: 0; }
+        #agenda-root .agenda-room-col:not(.active) { display: none; }
+        #agenda-root .agenda-room-col .agenda-col-head { display: none; }
+      }
+    </style>
+    <title>Agenda | Neocypherpunk Summit 2026</title>
+    <meta name="description" content="Agenda - Neocypherpunk Summit 2026">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@web3privacy">
+    <meta name="twitter:title" content="Agenda | Neocypherpunk Summit 2026">
+    <meta name="twitter:image" content="https://s26ber.web3privacy.info/img/banner-square.png?v=2">
+    <meta property="og:url" content="https://s26ber.web3privacy.info/agenda.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Agenda | Neocypherpunk Summit 2026">
+    <meta property="og:description" content="Agenda - Neocypherpunk Summit 2026">
+    <meta property="og:image" content="https://s26ber.web3privacy.info/img/banner-square.png?v=2">
+  </head>
+  <body>
+    <div class="relative w-full min-h-screen text-white">
+      <div id="header" class="fixed w-full h-18 z-40" style="top: 0px;">
+        <!-- Hidden checkbox for menu toggle -->
+        <input type="checkbox" id="mobile-menu-toggle" class="mobile-menu-checkbox" style="display: none;">
+
+        <div class="navbar-minimal px-10 py-4 pt-2">
+          <!-- Desktop Navigation -->
+          <div class="desktop-nav flex justify-between items-center my-1">
+            <!-- Logo -->
+            <div class="flex items-center">
+              <a href="https://web3privacy.info/" target="_blank">
+                <img src="./img/logo5.svg" alt="Web3Privacy Now" style="width: 13rem;">
+              </a>
+            </div>
+            <!-- Navigation Links -->
+            <div class="flex items-center gap-8 text-base">
+              <div class="m-1">
+                <a class="nav-link-minimal" href="./index.html#intro">Home</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="./index.html#speakers">Speakers</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal active" href="./agenda.html">Program</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="./index.html#tickets">Tickets</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="./index.html#partners">Partners</a>
+              </div>
+              <div class="m-1">
+                <a class="nav-link-minimal" href="https://tally.so/r/3lLqKo" target="_blank">Volunteer with Us</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Navigation -->
+          <div class="mobile-nav flex justify-between items-center">
+            <!-- Logo for Mobile -->
+            <div class="mobile-logo">
+              <a href="https://web3privacy.info/" target="_blank">
+                <img src="./img/logo5.svg" alt="Web3Privacy Now" style="width: 10rem;">
+              </a>
+            </div>
+            <!-- Mobile Navigation Controls -->
+            <div class="mobile-nav-controls">
+              <!-- Hamburger Icon -->
+              <label for="mobile-menu-toggle" class="hamburger-icon" data-hidden="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M3 6H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </label>
+
+              <!-- Close Icon -->
+              <label for="mobile-menu-toggle" class="close-icon" data-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </label>
+            </div>
+          </div>
+
+          <!-- Mobile Menu Panel -->
+          <div class="mobile-menu-panel" data-hidden="true">
+            <div class="mobile-menu-items">
+              <div class="mobile-nav-item">
+                <a class="nav-link-minimal" href="./index.html#intro">Home</a>
+              </div>
+              <div class="mobile-nav-item">
+                <a class="nav-link-minimal" href="./index.html#speakers">Speakers</a>
+              </div>
+              <div class="mobile-nav-item">
+                <a class="nav-link-minimal active" href="./agenda.html">Program</a>
+              </div>
+              <div class="mobile-nav-item">
+                <a class="nav-link-minimal" href="./index.html#tickets">Tickets</a>
+              </div>
+              <div class="mobile-nav-item">
+                <a class="nav-link-minimal" href="./index.html#partners">Partners</a>
+              </div>
+              <div class="mobile-nav-item">
+                <a class="nav-link-minimal" href="https://tally.so/r/3lLqKo" target="_blank">Volunteer with Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div style="padding-top: 100px;" class="px-4 py-20">
+        <div class="text-center" style="margin-bottom: 60px;">
+          <h1 class="testimonials-title text-center">Agenda</h1>
+        </div>
+
+        <!-- Agenda rendered from the pretalx schedule feed (widgets/schedule.json).
+             The hosted pretalx widget bundle isn't served on this instance, and the
+             public schedule page sends X-Frame-Options: DENY, so we fetch the JSON
+             feed (CORS open) and render it ourselves. -->
+        <div class="max-w-6xl mx-auto">
+          <div id="agenda-root" data-event-base="https://talx.dod.ngo/neocypherpunk-summit-2026">
+            <p id="agenda-status" class="text-center">Loading the agenda…</p>
+          </div>
+          <noscript>
+            <p class="text-center">
+              JavaScript is required to display the live agenda.
+              <a href="https://talx.dod.ngo/neocypherpunk-summit-2026/schedule/" target="_blank">View the schedule directly &rarr;</a>
+            </p>
+          </noscript>
+        </div>
+      </div>
+
+      <footer class="mobile-footer">
+        <div class="footer-inner">
+          <!-- Nav links -->
+          <nav class="footer-nav">
+            <a href="./index.html#speakers" class="footer-link">Speakers</a>
+            <a href="./index.html#tickets" class="footer-link">Tickets</a>
+            <a href="./index.html#partners" class="footer-link">Partners</a>
+            <a href="./index.html#team" class="footer-link">Team</a>
+            <a href="https://tally.so/r/3lLqKo" class="footer-link" target="_blank">Volunteer</a>
+          </nav>
+
+          <!-- Logo -->
+          <div class="footer-col-left">
+            <a href="https://web3privacy.info/" target="_blank" rel="noopener noreferrer">
+              <img src="./img/web3-privacylogo-horizontal.png" alt="Web3Privacy Now" style="width: 12rem;">
+            </a>
+          </div>
+
+          <!-- Socials -->
+          <div class="footer-social-icons">
+            <a href="https://t.me/+DMkrxGNeJzYyYzM0" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Telegram">
+              <img src="./img/telegram-1.svg" alt="Telegram" width="20" height="20">
+            </a>
+            <a href="https://twitter.com/web3privacy" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="X / Twitter">
+              <img src="./img/x.svg" alt="X / Twitter" width="20" height="20">
+            </a>
+            <a href="https://www.youtube.com/@Web3PrivacyNow" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.75 15.5V8.5l6 3.5-6 3.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  <script>
+    // Render the agenda from the pretalx schedule feed.
+    (function () {
+      var root = document.getElementById('agenda-root');
+      var status = document.getElementById('agenda-status');
+      var base = root.getAttribute('data-event-base');
+      var feed = base + '/schedule/widgets/schedule.json';
+
+      function esc(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      function localize(name) {
+        if (name == null) return '';
+        if (typeof name === 'string') return name;
+        return name.en || name[Object.keys(name)[0]] || '';
+      }
+
+      function fmtTime(iso, tz) {
+        try {
+          return new Date(iso).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: tz });
+        } catch (e) {
+          return iso.slice(11, 16);
+        }
+      }
+
+      function dayKey(iso, tz) {
+        try {
+          return new Date(iso).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: tz });
+        } catch (e) {
+          return iso.slice(0, 10);
+        }
+      }
+
+      var PX_PER_MIN = 3.6; // vertical scale of the timeline (keeps short sessions readable)
+
+      fetch(feed, { mode: 'cors' })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (data) {
+          var talks = (data.talks || []).slice().filter(function (t) { return t.start && t.end; });
+          if (!talks.length) {
+            status.textContent = 'The agenda has not been published yet. Please check back soon.';
+            return;
+          }
+          var tz = data.timezone || 'Europe/Berlin';
+
+          var roomName = {};
+          (data.rooms || []).forEach(function (rm) { roomName[rm.id] = localize(rm.name); });
+          var speakers = {};
+          (data.speakers || []).forEach(function (sp) { speakers[sp.code] = sp.name; });
+
+          // Preserve declared room order, but only keep rooms that have sessions.
+          var roomOrder = (data.rooms || []).map(function (rm) { return rm.id; })
+            .filter(function (id) { return talks.some(function (t) { return t.room === id; }); });
+          if (!roomOrder.length) roomOrder = [null];
+
+          // Group talks by day.
+          var days = {}, dayOrder = [];
+          talks.forEach(function (t) {
+            var k = dayKey(t.start, tz);
+            if (!days[k]) { days[k] = []; dayOrder.push(k); }
+            days[k].push(t);
+          });
+
+          var html = '';
+          dayOrder.forEach(function (k) {
+            var dayTalks = days[k];
+            var startMs = Math.min.apply(null, dayTalks.map(function (t) { return +new Date(t.start); }));
+            var endMs = Math.max.apply(null, dayTalks.map(function (t) { return +new Date(t.end); }));
+            var dayStart = new Date(Math.floor(startMs / 3600000) * 3600000); // floor to the hour
+            var totalMin = Math.ceil((endMs - +dayStart) / 60000);
+            var gridH = totalMin * PX_PER_MIN;
+
+            function topOf(iso) { return ((+new Date(iso)) - (+dayStart)) / 60000 * PX_PER_MIN; }
+
+            // Hour gridlines + gutter labels.
+            var lines = '', labels = '';
+            for (var m = 0; m <= totalMin; m += 60) {
+              var y = m * PX_PER_MIN;
+              lines += '<div class="agenda-hour" style="top:' + y + 'px"></div>';
+              var hr = new Date(+dayStart + m * 60000);
+              labels += '<div class="agenda-hour-label" style="top:' + y + 'px">' + esc(fmtTime(hr.toISOString(), tz)) + '</div>';
+            }
+
+            // Within a room, split overlapping sessions into side-by-side sub-columns.
+            function layout(items) {
+              items.sort(function (a, b) { return a.start < b.start ? -1 : a.start > b.start ? 1 : 0; });
+              var cluster = [], clusterEnd = -1;
+              function place(cl) {
+                var colEnds = [];
+                cl.forEach(function (it) {
+                  var s = +new Date(it.start), e = +new Date(it.end), ci = -1;
+                  for (var i = 0; i < colEnds.length; i++) { if (s >= colEnds[i]) { ci = i; break; } }
+                  if (ci < 0) ci = colEnds.length;
+                  colEnds[ci] = e; it._col = ci;
+                });
+                cl.forEach(function (it) { it._cols = colEnds.length; });
+              }
+              items.forEach(function (it) {
+                var s = +new Date(it.start);
+                if (cluster.length && s >= clusterEnd) { place(cluster); cluster = []; clusterEnd = -1; }
+                cluster.push(it);
+                clusterEnd = Math.max(clusterEnd, +new Date(it.end));
+              });
+              if (cluster.length) place(cluster);
+              return items;
+            }
+
+            // Room columns.
+            var cols = '', tabs = '';
+            roomOrder.forEach(function (rid, ri) {
+              tabs += '<button type="button" class="agenda-room-tab' + (ri === 0 ? ' active' : '') + '" data-idx="' + ri + '">' +
+                esc(rid == null ? 'Room' : (roomName[rid] || 'Room')) + '</button>';
+              var blocks = '';
+              layout(dayTalks.filter(function (t) { return t.room === rid; })).forEach(function (t) {
+                var top = topOf(t.start);
+                var h = Math.max(((+new Date(t.end)) - (+new Date(t.start))) / 60000 * PX_PER_MIN - 3, 18);
+                var w = 100 / (t._cols || 1);
+                var leftCss = 'calc(' + (t._col || 0) * w + '% + 4px)';
+                var widthCss = 'calc(' + w + '% - 8px)';
+                var names = (t.speakers || []).map(function (c) { return speakers[c] || c; }).filter(Boolean).join(', ');
+                var href = base + '/talk/' + encodeURIComponent(t.code) + '/';
+                blocks += '<a class="agenda-block" style="top:' + top + 'px;height:' + h + 'px;left:' + leftCss + ';width:' + widthCss + '" ' +
+                  'href="' + esc(href) + '" target="_blank" rel="noopener" title="' + esc(t.title) + '">' +
+                  '<p class="b-title">' + esc(t.title) + '</p>' +
+                  '<span class="b-time">' + esc(fmtTime(t.start, tz)) + '–' + esc(fmtTime(t.end, tz)) + '</span>' +
+                  (names ? '<span class="b-spk">' + esc(names) + '</span>' : '') +
+                  '</a>';
+              });
+              cols += '<div class="agenda-col agenda-room-col' + (ri === 0 ? ' active' : '') + '" data-idx="' + ri + '">' +
+                '<div class="agenda-col-head">' + esc(rid == null ? '' : (roomName[rid] || '')) + '</div>' +
+                '<div class="agenda-track" style="height:' + gridH + 'px">' + lines + blocks + '</div>' +
+              '</div>';
+            });
+
+            html += '<div class="agenda-day">' +
+              '<h2 class="agenda-day-title">' + esc(k) + '</h2>' +
+              '<div class="agenda-room-toggle">' + tabs + '</div>' +
+              '<div class="agenda-scroll"><div class="agenda-grid">' +
+                '<div class="agenda-col agenda-gutter">' +
+                  '<div class="agenda-col-head"></div>' +
+                  '<div class="agenda-track" style="height:' + gridH + 'px">' + labels + '</div>' +
+                '</div>' + cols +
+              '</div></div>' +
+            '</div>';
+          });
+          root.innerHTML = html;
+
+          // Mobile room toggle: switch which room column is visible (per day).
+          root.querySelectorAll('.agenda-day').forEach(function (day) {
+            var tabEls = day.querySelectorAll('.agenda-room-tab');
+            var colEls = day.querySelectorAll('.agenda-room-col');
+            tabEls.forEach(function (tab) {
+              tab.addEventListener('click', function () {
+                var idx = tab.getAttribute('data-idx');
+                tabEls.forEach(function (t) { t.classList.toggle('active', t === tab); });
+                colEls.forEach(function (c) { c.classList.toggle('active', c.getAttribute('data-idx') === idx); });
+              });
+            });
+          });
+        })
+        .catch(function (err) {
+          status.innerHTML = 'Could not load the agenda. ' +
+            '<a href="' + esc(base) + '/schedule/" target="_blank" rel="noopener">View it on pretalx &rarr;</a>';
+          if (window.console) console.error('Agenda load failed:', err);
+        });
+    })();
+
+    // Close mobile menu when a nav link is clicked
+    document.querySelectorAll('.mobile-menu-panel a').forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        var href = this.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          e.preventDefault();
+          var target = document.querySelector(href);
+          if (target) target.scrollIntoView();
+        }
+        setTimeout(function() {
+          document.getElementById('mobile-menu-toggle').checked = false;
+        }, 50);
+      });
+    });
+  </script>
+  </body>
+</html>
