@@ -4740,3 +4740,8 @@ footer.mobile-footer {
   }
 }
 
+
+/* Temporarily hidden blocks: remove the data-s27-hidden attribute to show one again */
+[data-s27-hidden] {
+  display: none !important;
+}

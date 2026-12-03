@@ -1,6 +1,6 @@
-# s26ber
+# s27ber
 
-Public repository of the code for the 2026 Web3Privacy Now Neo-Cypherpunk Summit in Berlin -  built with simple web-standard HTML and CSS
+Public repository of the code for the 2027 Web3Privacy Now Neo-Cypherpunk Summit in Berlin (June 2027) -  built with simple web-standard HTML and CSS
 
 ## CONTENTS
 
@@ -13,8 +13,7 @@ Public repository of the code for the 2026 Web3Privacy Now Neo-Cypherpunk Summit
 ## COMMENTS
 
 - This repository is automatically deployed on Github Pages 
-- The website has a unique subdomain: [s26ber.web3privacy.info](https://s26ber.web3privacy.info/)
-- [summit.web3privacy.info](https://summit.web3privacy.info/) redirects to this deployment
+- The website is published at [web3privacy.github.io/s27ber](https://web3privacy.github.io/s27ber/)
  
 ## LICENSE
 

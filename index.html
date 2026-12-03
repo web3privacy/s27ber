@@ -1,5 +1,5 @@
-<!-- v 1 of code for W3PN Neocypherpunk Summit 2026 --> 
-<!-- sauce: https://web3privacy.github.io/s26ber/ -->
+<!-- v 1 of code for W3PN Neocypherpunk Summit 2027 --> 
+<!-- sauce: https://github.com/web3privacy/s27ber -->
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -8,19 +8,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
     <meta http-equiv="content-security-policy" content="script-src 'self' 'unsafe-inline'; form-action 'self';">
-    <link href="./w3pevent.css?v=5" rel="stylesheet">
-    <title>Neocypherpunk Summit | 14 Jun 2026</title>
-    <meta name="description" content="14 Jun 2026 - 2025 was an exceptional year: 10000 people, 130 speakers from Eva Galperin (EFF) to Roger Dingledine (Tor) speaking. We decided to make a sequel and strengthen Cypherpunk activism, culture and actions.">
+    <link href="./w3pevent.css?v=6" rel="stylesheet">
+    <title>Neocypherpunk Summit | Berlin, June 2027</title>
+    <meta name="description" content="June 2027, Berlin. Bubble burst: the AI bubble and other bubbles, including Big Tech, military tech and authoritarianism. So what new reality do we create post-bubble?">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@web3privacy">
-    <meta name="twitter:title" content="Neocypherpunk Summit #1">
-    <meta name="twitter:description" content="14 Jun 2026 - 2025 was an exceptional year: 10000 people, 130 speakers from Eva Galperin (EFF) to Roger Dingledine (Tor) speaking. We decided to make a sequel and strengthen Cypherpunk activism, culture and actions.">
-    <meta name="twitter:image" content="https://s26ber.web3privacy.info/img/embed.png">
-    <meta property="og:url" content="https://s26ber.web3privacy.info">
+    <meta name="twitter:title" content="Neocypherpunk Summit 2027">
+    <meta name="twitter:description" content="June 2027, Berlin. Bubble burst: the AI bubble and other bubbles, including Big Tech, military tech and authoritarianism. So what new reality do we create post-bubble?">
+    <meta name="twitter:image" content="https://web3privacy.github.io/s27ber/img/embed.png">
+    <meta property="og:url" content="https://web3privacy.github.io/s27ber/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Neocypherpunk Summit #1">
-    <meta property="og:description" content="14 Jun 2026 - 2025 was an exceptional year: 10000 people, 130 speakers from Eva Galperin (EFF) to Roger Dingledine (Tor) speaking. We decided to make a sequel and strengthen Cypherpunk activism, culture and actions.">
-    <meta property="og:image" content="https://s26ber.web3privacy.info/img/embed.png">
+    <meta property="og:title" content="Neocypherpunk Summit 2027">
+    <meta property="og:description" content="June 2027, Berlin. Bubble burst: the AI bubble and other bubbles, including Big Tech, military tech and authoritarianism. So what new reality do we create post-bubble?">
+    <meta property="og:image" content="https://web3privacy.github.io/s27ber/img/embed.png">
     <meta property="og:image:width" content="1177">
     <meta property="og:image:height" content="791">
   </head>
@@ -45,9 +45,9 @@
                 <a class="nav-link-minimal" href="#speakers">Speakers</a>
               </div>
               <div class="m-1">
-                <a class="nav-link-minimal" href="./agenda.html">Program</a>
+                <a class="nav-link-minimal" aria-disabled="true" style="opacity: 0.4; cursor: default; pointer-events: none">Program</a>
               </div>
-              <div class="m-1">
+              <div class="m-1" data-s27-hidden>
                 <a class="nav-link-minimal" href="#tickets">Tickets</a>
               </div>
               <div class="m-1">
@@ -106,9 +106,9 @@
             <a class="nav-link-minimal" href="#speakers">Speakers</a>
           </label>
           <label for="mobile-menu-toggle" class="mobile-nav-item">
-            <a class="nav-link-minimal" href="./agenda.html">Program</a>
+            <a class="nav-link-minimal" aria-disabled="true" style="opacity: 0.4; cursor: default; pointer-events: none">Program</a>
           </label>
-          <label for="mobile-menu-toggle" class="mobile-nav-item">
+          <label for="mobile-menu-toggle" class="mobile-nav-item" data-s27-hidden>
             <a class="nav-link-minimal" href="#tickets">Tickets</a>
           </label>
           <label for="mobile-menu-toggle" class="mobile-nav-item">
@@ -131,9 +131,9 @@
             <div class="hero-spacer"></div>
             <img src="./img/logo white.png" alt="Neocypherpunk Summit" class="hero-logo">
             <div class="hero-main">
-              <h2 class="about-headline">Without privacy there is no democracy.</h2>
-              <p class="hero-tagline">June 14 2026, 10:00 - 18:00<br><a href="https://luma.com/f47k4xnd" target="_blank">Funkhaus Berlin</a></p>
-              <a href="https://luma.com/f47k4xnd" class="feature-btn" target="_blank">Register here →</a>
+              <h2 class="about-headline">Bubble burst</h2>
+              <p class="hero-tagline">June 2027, Berlin</p>
+              <span class="feature-btn">Registration opens soon</span>
             </div>
           </div>
         </div>
@@ -143,14 +143,32 @@
       <!-- About Section (anchor preserved for nav) -->
       <div id="about" class="w-full"></div>
 
-      <!-- Summit Description -->
-      <section class="text-white px-4" style="margin-top: var(--section-gap);">
+      <!-- Summit Theme -->
+      <section id="theme" class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <h2 class="testimonials-title text-center">2027 Theme: Bubble burst</h2>
+        </div>
         <div class="mx-auto max-w-4xl text-center">
           <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85);">
-            Gathering at Berlin's historic Funkhaus, the <strong>Neocypherpunk Summit</strong> brings together a global network of hacktivists, researchers, technologists, whistleblowers, philosophers, lawyers &amp; policy-makers.
+            A metaphor of the AI bubble and other bubbles bursting, including Big Tech, military tech and authoritarianism.
           </p>
           <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85); margin-top: 1rem;">
-            From defending resistance networks under political duress to scaling cryptography as civic infrastructure, the summit explores how open protocols and privacy tools become a resilient, shared foundation for digital autonomy, free assembly, and accountability.
+            So what new reality do we create post-bubble?
+          </p>
+        </div>
+      </section>
+
+      <!-- Road to Cypherpunk Congress -->
+      <section id="road-to-congress" class="text-white px-4" style="margin-top: var(--section-gap);">
+        <div class="text-center" style="margin-bottom: var(--section-title-gap);">
+          <h2 class="testimonials-title text-center">Road to Cypherpunk Congress</h2>
+        </div>
+        <div class="mx-auto max-w-4xl text-center">
+          <p class="text-lg" style="line-height: 1.7; color: rgba(255,255,255,0.85);">
+            Summit + Congress: life after the bubble.
+          </p>
+          <p style="margin-top: 1.5rem;">
+            <a href="https://web3privacy.github.io/c27lis/" class="feature-btn" target="_blank" rel="noopener">Cypherpunk Congress, Lisbon, October 2027 →</a>
           </p>
         </div>
       </section>
@@ -318,7 +336,7 @@
       </section>
 
       <!-- Conference Themes Section -->
-      <section class="px-4" style="margin-top: var(--section-gap);">
+      <section class="px-4" style="margin-top: var(--section-gap);" data-s27-hidden>
         <div class="text-center" style="margin-bottom: var(--section-title-gap);">
           <h2 class="testimonials-title text-center">Neocypherpunk Themes</h2>
         </div>
@@ -1313,7 +1331,7 @@
       </div>
       <div id="speakers" class="text-white px-4" style="margin-top: var(--section-gap);">
         <div class="text-center" style="margin-bottom: var(--section-title-gap);">
-          <h2 class="testimonials-title text-center">Speakers</h2>
+          <h2 class="testimonials-title text-center">Past Speakers</h2>
         </div>
         <div>
           <div class="grid gap-4 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
@@ -2337,7 +2355,7 @@
   </div>
 </a>
 
-            <div class="person-item border border-white/30">
+            <div class="person-item border border-white/30" data-s27-hidden>
               <div>
                 <img src="https://congress.web3privacy.info/img/features/3.webp" alt="More speakers coming soon" class="aspect-square object-cover w-full">
               </div>
@@ -2348,7 +2366,7 @@
           </div>
         </div>
         <div class="text-center mt-10 mb-4">
-          <a href="https://talx.dod.ngo/neocypherpunk-summit-2026/cfp" class="feature-btn" target="_blank">Apply to speak →</a>
+          <span class="feature-btn">Call for contributors opens soon</span>
         </div>
       </div>
     </div>
@@ -2375,7 +2393,7 @@
       </section>
 
       <!-- About Funkhaus Section -->
-      <section class="text-white px-4" style="margin-top: var(--section-gap);">
+      <section class="text-white px-4" style="margin-top: var(--section-gap);" data-s27-hidden>
         <div class="text-center" style="margin-bottom: var(--section-title-gap);">
           <h2 class="testimonials-title text-center">About Funkhaus</h2>
         </div>
@@ -2407,7 +2425,7 @@
       <!-- Donors Section -->
       <div id="partners" class="text-white px-4" style="margin-top: var(--section-gap);">
         <div class="text-center" style="margin-bottom: var(--section-title-gap);">
-          <div class="testimonials-title">Donors</div>
+          <div class="testimonials-title">Past Donors</div>
           <div class="display-md text-mild mt-4">We are grateful for your generous support of Web3Privacy Now</div>
         </div>
         <div class="grid gap-4 grid-cols-2 md:grid-cols-4 lg:grid-cols-4 mx-auto" style="max-width: 1100px;">
@@ -2471,7 +2489,7 @@
       <!-- Partners Section -->
       <div id="partners-orgs" class="text-white px-4" style="margin-top: var(--section-gap);">
         <div class="text-center" style="margin-bottom: var(--section-title-gap);">
-          <div class="testimonials-title">Partners</div>
+          <div class="testimonials-title">Past Partners</div>
           <div class="display-md text-mild mt-4">Thank you for your trust, care and collaboration</div>
         </div>
         <div class="grid gap-4 grid-cols-2 md:grid-cols-4 lg:grid-cols-4 mx-auto" style="max-width: 1100px;">
@@ -2617,7 +2635,7 @@
       </div>
 
       <!-- Tickets Section -->
-      <div id="tickets" class="text-white px-4" style="margin-top: var(--section-gap);">
+      <div id="tickets" class="text-white px-4" style="margin-top: var(--section-gap);" data-s27-hidden>
         <div class="text-center" style="margin-bottom: var(--section-title-gap);">
           <div class="testimonials-title">Tickets</div>
         </div>
@@ -3064,7 +3082,7 @@
           </div>
 
           <!-- FAQ Item 3 -->
-          <div class="faq-item">
+          <div data-s27-hidden class="faq-item">
             <button class="faq-header" onclick="toggleFaq(3)">
               <h3 class="faq-question">How do I get to the venue?</h3>
               <span class="faq-icon" id="faq-icon-3">+</span>
