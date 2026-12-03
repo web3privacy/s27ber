@@ -4745,3 +4745,65 @@ footer.mobile-footer {
 [data-s27-hidden] {
   display: none !important;
 }
+
+/* 2026 results block */
+.results-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+}
+.results-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.results-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+}
+.results-number {
+  font-size: 3rem;
+  line-height: 1.1;
+  font-weight: 500;
+}
+.results-label {
+  margin-top: 0.5rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+.results-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.results-kicker {
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+.results-case-title {
+  font-size: 1.75rem;
+  margin-top: 0.5rem;
+}
+.results-case blockquote {
+  max-width: 44rem;
+  margin: 1.5rem auto 1rem;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+}
+@media (max-width: 767px) {
+  .results-stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.results-links .feature-btn {
+  margin: 0;
+}
