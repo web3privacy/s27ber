@@ -4775,11 +4775,9 @@ footer.mobile-footer {
   color: rgba(255, 255, 255, 0.7);
 }
 .results-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
-  margin: 1rem 0;
 }
 .results-kicker {
   font-size: 0.8rem;
@@ -4805,5 +4803,16 @@ footer.mobile-footer {
 }
 
 .results-links .feature-btn {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: none;
   margin: 0;
+}
+@media (max-width: 767px) {
+  .results-links {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
