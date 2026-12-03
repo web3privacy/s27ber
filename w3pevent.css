@@ -73,7 +73,7 @@ body {
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/Inter-Regular.woff2") format("woff2");
+  src: url("fonts/Inter-Regular.woff2") format("woff2");
 }
 
 /* Inter Medium (500) - for headings, labels, display */
@@ -82,7 +82,7 @@ body {
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/Inter-Medium.woff2") format("woff2");
+  src: url("fonts/Inter-Medium.woff2") format("woff2");
 }
 
 /* === TYPOGRAPHY UTILITY CLASSES === */
@@ -535,10 +535,10 @@ body {
   bg-opacity: 1;
   background-color: #0e0324;
   background-image:
-    url("/img/top left.svg"),
-    url("/img/top right.svg"),
-    url("/img/bottom-left.svg"),
-    url("/img/bottom-right.svg");
+    url("img/top left.svg"),
+    url("img/top right.svg"),
+    url("img/bottom-left.svg"),
+    url("img/bottom-right.svg");
   background-size: 50% auto, 50% auto, 50% auto, 50% auto;
   background-position: top left, top right, bottom left, bottom right;
   background-repeat: no-repeat, no-repeat, no-repeat, no-repeat;
@@ -800,7 +800,7 @@ table.table-custom {
   z-index: 2;
 }
 #manifesto {
-  background-image: url(/img/manifesto.webp);
+  background-image: url(img/manifesto.webp);
   background-repeat: no-repeat;
   background-size: contain;
   background-position-x: center;
