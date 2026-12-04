@@ -5444,7 +5444,7 @@ body .hero-bubble-layout .hero-episode span {
 body .hero-bubble-layout .hero-tagline,
 body .theme-lead,
 body .text-column {
-  background: rgba(236, 236, 244, 0.62);
+  background: rgba(166, 166, 176, 0.62);
   border-radius: 20px;
   -webkit-backdrop-filter: blur(5px) brightness(5);
   backdrop-filter: blur(5px) brightness(5);
@@ -5464,4 +5464,9 @@ body .theme-lead p {
 }
 body .theme-lead p:first-of-type {
   max-width: 44em;
+}
+
+/* hero date: pill corners, like the button below it */
+body .hero-bubble-layout .hero-tagline {
+  border-radius: 50px;
 }

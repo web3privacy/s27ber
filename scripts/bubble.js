@@ -7,7 +7,7 @@
 
   var css = document.createElement("link");
   css.rel = "stylesheet";
-  css.href = "./bubble.css?v=7";
+  css.href = "./scripts/bubble.css?v=7";
   document.head.appendChild(css);
 
   [".theme-lead", ".hero-bubble-layout .hero-tagline"].forEach(function (selector, index) {
