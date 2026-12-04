@@ -4917,7 +4917,7 @@ h2,
   gap: 0.75rem;
   padding: 0.75rem 1rem;
   /* same tone as the other cards, translucent over the photo */
-  background: rgba(31, 20, 52, 0.86);
+  background: rgba(28, 28, 31, 0.86);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
@@ -5052,8 +5052,8 @@ h2,
 }
 @media (max-width: 767px) {
   .text-column p {
-    text-align: left;
-    text-align-last: auto;
+    text-align-last: left;
+    text-wrap: wrap;
   }
 }
 .text-column p {
@@ -5201,4 +5201,129 @@ h3:not(.results-case-title):not(.feature-title):not(.theme-flip-title),
   font-family: "Nunito", "Inter", sans-serif !important;
   font-weight: 800 !important;
   letter-spacing: 0 !important;
+}
+
+/* Larger titles, tighter hero */
+.testimonials-title {
+  font-size: clamp(2rem, 8.4vw, 4rem) !important;
+  line-height: 1.12 !important;
+}
+.results-case-title {
+  font-size: clamp(2rem, 4vw, 3rem) !important;
+}
+.hero-bubble-layout .hero-name,
+.hero-bubble-layout .hero-episode {
+  font-size: clamp(2rem, 10vw, 2.75rem);
+  line-height: 1.1;
+}
+.hero-bubble-layout .hero-episode {
+  margin-top: 0.3em;
+}
+@media (min-width: 768px) {
+  .hero-bubble-layout .hero-name,
+  .hero-bubble-layout .hero-episode {
+    font-size: clamp(3rem, 6.2vw, 5.25rem);
+  }
+}
+@media (min-width: 768px) and (max-height: 760px) {
+  .hero-bubble-layout .hero-name,
+  .hero-bubble-layout .hero-episode {
+    font-size: 3.25rem;
+  }
+}
+
+/* theme heading as artwork */
+.theme-title-art {
+  margin: 0;
+}
+.theme-title-art img {
+  display: block;
+  width: min(100%, 52rem);
+  height: auto;
+  margin: 0 auto;
+}
+
+/* 2027 background: one repeating tile of img/summit-2027/BACKGROUND_HUGE.png */
+body {
+  background-color: #0b0b0c;
+  background-image: url("img/summit-2027/bg_tile.png");
+  background-size: 238px 541px;
+  background-position: top center;
+  background-repeat: repeat;
+}
+
+/* menu hover in the logo pink */
+.nav-link-minimal:hover,
+.nav-link:hover,
+.mobile-nav-controls label:hover {
+  color: #ff3dac;
+}
+.nav-button-minimal:hover {
+  background-color: rgba(255, 61, 172, 0.12);
+}
+
+/* translucent frosted plates: the pattern shows through, blurred */
+.results-wrap .results-case,
+.results-wrap .results-links .feature-btn {
+  background: rgba(255, 255, 255, 0.05);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+}
+.results-wrap .results-links .feature-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* One frosted-glass style for every plate and button.
+   Keep new cards and buttons on this list instead of giving them their own fill. */
+body .feature-btn,
+body .feature-card,
+body .person-item,
+body .testimonial-card,
+body .faq-item,
+body .results-card,
+body .congress-card,
+body .team-badge,
+body .team-handle,
+body .hero-badge,
+body .nav-button-minimal {
+  background-color: rgba(255, 255, 255, 0.05);
+  background-image: none;
+  border-color: transparent;
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+}
+body a.feature-btn:hover,
+body a.team-badge:hover,
+body a.team-handle:hover,
+body a.hero-badge:hover,
+body button.nav-button-minimal:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: transparent;
+}
+body .faq-item:hover,
+body .testimonial-card:hover,
+body .feature-card:hover,
+body a.congress-card:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  background-image: none;
+  border-color: transparent;
+}
+
+/* tight gap between the name and the episode line */
+.hero-bubble-layout .hero-name {
+  margin-bottom: 0 !important;
+}
+.hero-bubble-layout .hero-episode {
+  margin-top: 0 !important;
+}
+
+.results-wrap .results-case-title {
+  line-height: 1.1 !important;
+}
+
+/* more line width on phones keeps the word gaps of justified text small */
+@media (max-width: 767px) {
+  .text-column {
+    padding: 0 1.25rem;
+  }
 }
