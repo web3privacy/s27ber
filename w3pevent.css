@@ -55,8 +55,8 @@
   --label-sm-ls: 2.5%;
 
   /* === SPACING TOKENS === */
-  --section-gap: 4.5rem;      /* 72px — vertical gap between major sections */
-  --section-title-gap: 2rem;  /* 32px — gap below section titles */
+  --section-gap: clamp(5.5rem, 11vw, 10rem);      /* 88-160px between major sections */
+  --section-title-gap: clamp(2rem, 4vw, 3.5rem);  /* 32-56px below section titles */
 }
 
 /* Global overflow fix */
@@ -5326,4 +5326,142 @@ body a.congress-card:hover {
   .text-column {
     padding: 0 1.25rem;
   }
+}
+
+/* hero date: bold black capitals in a grey box */
+.hero-bubble-layout .hero-tagline {
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 0.35em 0.8em;
+  background: #aeaeb2;
+  color: #000 !important;
+  font-family: "Nunito", "Inter", sans-serif !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-shadow: none !important;
+}
+
+/* theme description: same grey box as the hero date */
+.theme-lead {
+  width: fit-content;
+  max-width: min(72rem, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.25rem 1.75rem;
+  background: #aeaeb2;
+}
+.theme-lead p {
+  color: #000 !important;
+  font-weight: 800 !important;
+  text-shadow: none !important;
+  text-wrap: balance;
+}
+
+/* section titles: larger, in the same grey as the boxes */
+body .testimonials-title,
+body .testimonials-title span {
+  color: #aeaeb2 !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+body .testimonials-title {
+  font-size: clamp(2.25rem, 9.6vw, 5.25rem) !important;
+  line-height: 1.1 !important;
+}
+
+/* speaker names a bit bolder */
+.person-item .speaker-name {
+  font-weight: 800 !important;
+}
+
+/* "What is Neocypherpunk?" text in the same grey box */
+body .text-column {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 56rem;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 1.75rem 2rem !important;
+  background: #aeaeb2;
+}
+body .text-column p,
+body .text-column p a {
+  color: #000 !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+}
+body .text-column p a {
+  text-decoration: underline;
+}
+body .text-column > :last-child {
+  margin-bottom: 0 !important;
+}
+@media (max-width: 767px) {
+  body .text-column {
+    padding: 1.25rem 1rem !important;
+  }
+}
+body .text-column p:last-child {
+  text-align-last: center;
+}
+
+/* one rhythm between sections: only --section-gap separates them */
+body #team,
+body #testimonials {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+body #volunteer-section {
+  margin-top: var(--section-gap) !important;
+}
+/* spacing left over below the last item of the previous section */
+body #speakers > div:last-child,
+body #previous-events .hero-badge-wrap,
+body #team > .text-center:last-child,
+body #testimonials .testimonials-container {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+body .testimonials-header .testimonials-title {
+  margin-bottom: var(--section-title-gap) !important;
+}
+body #team .testimonials-title,
+body #testimonials .testimonials-title {
+  margin-top: 0 !important;
+}
+
+/* hero title in the same grey as the section titles */
+body .hero-bubble-layout .hero-name,
+body .hero-bubble-layout .hero-name span,
+body .hero-bubble-layout .hero-episode,
+body .hero-bubble-layout .hero-episode span {
+  color: #aeaeb2 !important;
+}
+
+/* grey plates: rounded and frosted like the dark ones (brightness() lifts the faint pattern so it shows through) */
+body .hero-bubble-layout .hero-tagline,
+body .theme-lead,
+body .text-column {
+  background: rgba(236, 236, 244, 0.62);
+  border-radius: 20px;
+  -webkit-backdrop-filter: blur(5px) brightness(5);
+  backdrop-filter: blur(5px) brightness(5);
+}
+
+/* theme description in three lines on wide screens: two for the first sentence, one for the question */
+body .theme-lead p:first-of-type {
+  max-width: 34em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* theme description in capitals, still two lines plus one on wide screens */
+body .theme-lead p {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+body .theme-lead p:first-of-type {
+  max-width: 44em;
 }
