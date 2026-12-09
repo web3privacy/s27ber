@@ -5470,3 +5470,14 @@ body .theme-lead p:first-of-type {
 body .hero-bubble-layout .hero-tagline {
   border-radius: 50px;
 }
+
+/* theme text: every paragraph in a readable column */
+body .theme-lead p {
+  max-width: 40em;
+  margin-left: auto;
+  margin-right: auto;
+  text-wrap: balance;
+}
+body .theme-lead p:first-of-type {
+  max-width: 40em;
+}
