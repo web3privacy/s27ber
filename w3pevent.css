@@ -5481,3 +5481,156 @@ body .theme-lead p {
 body .theme-lead p:first-of-type {
   max-width: 40em;
 }
+
+/* BURST: six bubble cards (icons are added later inside .burst-icon) */
+.burst-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.burst-card {
+  padding-top: 0.5rem !important;
+}
+.burst-icon {
+  width: 9rem;
+  height: 9rem;
+  margin: 1.75rem auto 0;
+}
+.burst-icon:empty {
+  display: none;
+}
+.burst-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.burst-card .feature-title {
+  margin-top: 1.5rem;
+}
+.burst-card .feature-description {
+  padding-bottom: 2rem;
+}
+@media (max-width: 1023px) {
+  .burst-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 639px) {
+  .burst-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+}
+body #burst .testimonials-title {
+  text-wrap: balance;
+}
+
+/* BURST card text: even edges, with hyphenation */
+.burst-card .feature-description {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  text-align: justify;
+  text-align-last: center;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  text-wrap: wrap;
+}
+
+/* theme text: even edges, with hyphenation (lines ended by a break stay centred) */
+body .theme-lead p {
+  text-align: justify;
+  text-align-last: center;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  text-wrap: wrap;
+}
+
+/* theme text: opening line, two frosted cards, key sentence and closing line, set on the page without a big plate */
+body .theme-lead {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+  width: auto;
+  max-width: min(68rem, 100%);
+  margin: 0 auto;
+  padding: 0 1rem;
+  background: none;
+  border-radius: 0;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  text-align: center;
+}
+body .theme-lead .theme-line {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+}
+body .theme-lead .theme-top,
+body .theme-lead .theme-key,
+body .theme-lead .theme-close {
+  grid-column: 1 / -1;
+  max-width: none;
+  margin: 0 !important;
+  font-weight: 800 !important;
+  text-shadow: none !important;
+  letter-spacing: 0.02em;
+  text-wrap: balance;
+}
+body .theme-lead .theme-top {
+  color: #aeaeb2 !important;
+  text-transform: uppercase;
+  font-size: clamp(1.5rem, 3.4vw, 2.3rem);
+  line-height: 1.3 !important;
+  margin-bottom: clamp(.75rem, 2vw, 1.5rem) !important;
+}
+body .theme-lead .theme-key,
+body .theme-lead .theme-close {
+  color: #fff !important;
+  text-transform: none;
+  line-height: 1.35 !important;
+}
+body .theme-lead .theme-key {
+  font-size: clamp(1.3rem, 2.6vw, 1.9rem);
+  margin: clamp(.75rem, 2vw, 1.5rem) 0 !important;
+}
+body .theme-lead .theme-close {
+  font-size: clamp(1.5rem, 3.4vw, 2.3rem);
+}
+body .theme-lead .theme-key .theme-line,
+body .theme-lead .theme-close .theme-line { display: block; }
+body .theme-lead .theme-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  background: rgba(255, 255, 255, 0.05);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+  border-radius: 20px;
+  text-align: left;
+}
+body .theme-lead .theme-text {
+  max-width: none;
+  margin: 0 !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.7 !important;
+  text-transform: none;
+  letter-spacing: 0;
+  text-align: left;
+  text-shadow: none !important;
+  text-wrap: pretty;
+}
+@media (max-width: 820px) {
+  body .theme-lead { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  body .theme-lead .theme-key { margin: .75rem 0 !important; }
+}
+
+body .theme-lead p { -webkit-hyphens: manual; hyphens: manual; }
+body .theme-lead .theme-text { text-align: left !important; text-align-last: left !important; }
+body .theme-lead .theme-top,
+body .theme-lead .theme-key,
+body .theme-lead .theme-close { text-align: center !important; text-align-last: center !important; }
